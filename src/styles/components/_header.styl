@@ -103,11 +103,15 @@
       
 
   li
-    p1()
+    px2em(font-size, 18)
+    line-height 1.5
     color white
     +md-max()
       p3()
 
+    &:not(.h2)
+      +lg()
+        margin-top 5px
     &.h2
       px2em(font-size, 26)
       font-weight bold
@@ -120,13 +124,11 @@
 
   +lg()
     li
-        p1()
-        list-style none
-        display inline-block
-        margin-left 15px
-        margin-right 15px
-        color white
-        padding-top
+      list-style none
+      display inline-block
+      margin-left 15px
+      margin-right 15px
+      color white
 
       a
         &:hover
