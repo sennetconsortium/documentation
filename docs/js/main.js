@@ -2,34 +2,8 @@
  * sennetdocs - 
  * @version v0.1.0
  * @link https://docs.sennetconsortium.org/
- * @date Wed Nov 18 2026 09:39:51 GMT-0500 (Eastern Standard Time)
+ * @date Wed Dec 09 2026 10:10:44 GMT-0500 (Eastern Standard Time)
  */
-var _this19 = this;
-function _wrapNativeSuper(Class) { var _cache = typeof Map === "function" ? new Map() : undefined; _wrapNativeSuper = function _wrapNativeSuper(Class) { if (Class === null || !_isNativeFunction(Class)) return Class; if (typeof Class !== "function") { throw new TypeError("Super expression must either be null or a function"); } if (typeof _cache !== "undefined") { if (_cache.has(Class)) return _cache.get(Class); _cache.set(Class, Wrapper); } function Wrapper() { return _construct(Class, arguments, _getPrototypeOf(this).constructor); } Wrapper.prototype = Object.create(Class.prototype, { constructor: { value: Wrapper, enumerable: false, writable: true, configurable: true } }); return _setPrototypeOf(Wrapper, Class); }; return _wrapNativeSuper(Class); }
-function _construct(Parent, args, Class) { if (_isNativeReflectConstruct()) { _construct = Reflect.construct.bind(); } else { _construct = function _construct(Parent, args, Class) { var a = [null]; a.push.apply(a, args); var Constructor = Function.bind.apply(Parent, a); var instance = new Constructor(); if (Class) _setPrototypeOf(instance, Class.prototype); return instance; }; } return _construct.apply(null, arguments); }
-function _isNativeFunction(fn) { return Function.toString.call(fn).indexOf("[native code]") !== -1; }
-function _createForOfIteratorHelper(o, allowArrayLike) { var it = typeof Symbol !== "undefined" && o[Symbol.iterator] || o["@@iterator"]; if (!it) { if (Array.isArray(o) || (it = _unsupportedIterableToArray(o)) || allowArrayLike && o && typeof o.length === "number") { if (it) o = it; var i = 0; var F = function F() {}; return { s: F, n: function n() { if (i >= o.length) return { done: true }; return { done: false, value: o[i++] }; }, e: function e(_e) { throw _e; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var normalCompletion = true, didErr = false, err; return { s: function s() { it = it.call(o); }, n: function n() { var step = it.next(); normalCompletion = step.done; return step; }, e: function e(_e2) { didErr = true; err = _e2; }, f: function f() { try { if (!normalCompletion && it["return"] != null) it["return"](); } finally { if (didErr) throw err; } } }; }
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
-function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
-function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
-function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
-function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
-function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
-function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-function _defineProperty(obj, key, value) { key = _toPropertyKey(key); if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-function _regeneratorRuntime() { "use strict"; /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */ _regeneratorRuntime = function _regeneratorRuntime() { return exports; }; var exports = {}, Op = Object.prototype, hasOwn = Op.hasOwnProperty, defineProperty = Object.defineProperty || function (obj, key, desc) { obj[key] = desc.value; }, $Symbol = "function" == typeof Symbol ? Symbol : {}, iteratorSymbol = $Symbol.iterator || "@@iterator", asyncIteratorSymbol = $Symbol.asyncIterator || "@@asyncIterator", toStringTagSymbol = $Symbol.toStringTag || "@@toStringTag"; function define(obj, key, value) { return Object.defineProperty(obj, key, { value: value, enumerable: !0, configurable: !0, writable: !0 }), obj[key]; } try { define({}, ""); } catch (err) { define = function define(obj, key, value) { return obj[key] = value; }; } function wrap(innerFn, outerFn, self, tryLocsList) { var protoGenerator = outerFn && outerFn.prototype instanceof Generator ? outerFn : Generator, generator = Object.create(protoGenerator.prototype), context = new Context(tryLocsList || []); return defineProperty(generator, "_invoke", { value: makeInvokeMethod(innerFn, self, context) }), generator; } function tryCatch(fn, obj, arg) { try { return { type: "normal", arg: fn.call(obj, arg) }; } catch (err) { return { type: "throw", arg: err }; } } exports.wrap = wrap; var ContinueSentinel = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} var IteratorPrototype = {}; define(IteratorPrototype, iteratorSymbol, function () { return this; }); var getProto = Object.getPrototypeOf, NativeIteratorPrototype = getProto && getProto(getProto(values([]))); NativeIteratorPrototype && NativeIteratorPrototype !== Op && hasOwn.call(NativeIteratorPrototype, iteratorSymbol) && (IteratorPrototype = NativeIteratorPrototype); var Gp = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(IteratorPrototype); function defineIteratorMethods(prototype) { ["next", "throw", "return"].forEach(function (method) { define(prototype, method, function (arg) { return this._invoke(method, arg); }); }); } function AsyncIterator(generator, PromiseImpl) { function invoke(method, arg, resolve, reject) { var record = tryCatch(generator[method], generator, arg); if ("throw" !== record.type) { var result = record.arg, value = result.value; return value && "object" == _typeof(value) && hasOwn.call(value, "__await") ? PromiseImpl.resolve(value.__await).then(function (value) { invoke("next", value, resolve, reject); }, function (err) { invoke("throw", err, resolve, reject); }) : PromiseImpl.resolve(value).then(function (unwrapped) { result.value = unwrapped, resolve(result); }, function (error) { return invoke("throw", error, resolve, reject); }); } reject(record.arg); } var previousPromise; defineProperty(this, "_invoke", { value: function value(method, arg) { function callInvokeWithMethodAndArg() { return new PromiseImpl(function (resolve, reject) { invoke(method, arg, resolve, reject); }); } return previousPromise = previousPromise ? previousPromise.then(callInvokeWithMethodAndArg, callInvokeWithMethodAndArg) : callInvokeWithMethodAndArg(); } }); } function makeInvokeMethod(innerFn, self, context) { var state = "suspendedStart"; return function (method, arg) { if ("executing" === state) throw new Error("Generator is already running"); if ("completed" === state) { if ("throw" === method) throw arg; return doneResult(); } for (context.method = method, context.arg = arg;;) { var delegate = context.delegate; if (delegate) { var delegateResult = maybeInvokeDelegate(delegate, context); if (delegateResult) { if (delegateResult === ContinueSentinel) continue; return delegateResult; } } if ("next" === context.method) context.sent = context._sent = context.arg;else if ("throw" === context.method) { if ("suspendedStart" === state) throw state = "completed", context.arg; context.dispatchException(context.arg); } else "return" === context.method && context.abrupt("return", context.arg); state = "executing"; var record = tryCatch(innerFn, self, context); if ("normal" === record.type) { if (state = context.done ? "completed" : "suspendedYield", record.arg === ContinueSentinel) continue; return { value: record.arg, done: context.done }; } "throw" === record.type && (state = "completed", context.method = "throw", context.arg = record.arg); } }; } function maybeInvokeDelegate(delegate, context) { var methodName = context.method, method = delegate.iterator[methodName]; if (undefined === method) return context.delegate = null, "throw" === methodName && delegate.iterator["return"] && (context.method = "return", context.arg = undefined, maybeInvokeDelegate(delegate, context), "throw" === context.method) || "return" !== methodName && (context.method = "throw", context.arg = new TypeError("The iterator does not provide a '" + methodName + "' method")), ContinueSentinel; var record = tryCatch(method, delegate.iterator, context.arg); if ("throw" === record.type) return context.method = "throw", context.arg = record.arg, context.delegate = null, ContinueSentinel; var info = record.arg; return info ? info.done ? (context[delegate.resultName] = info.value, context.next = delegate.nextLoc, "return" !== context.method && (context.method = "next", context.arg = undefined), context.delegate = null, ContinueSentinel) : info : (context.method = "throw", context.arg = new TypeError("iterator result is not an object"), context.delegate = null, ContinueSentinel); } function pushTryEntry(locs) { var entry = { tryLoc: locs[0] }; 1 in locs && (entry.catchLoc = locs[1]), 2 in locs && (entry.finallyLoc = locs[2], entry.afterLoc = locs[3]), this.tryEntries.push(entry); } function resetTryEntry(entry) { var record = entry.completion || {}; record.type = "normal", delete record.arg, entry.completion = record; } function Context(tryLocsList) { this.tryEntries = [{ tryLoc: "root" }], tryLocsList.forEach(pushTryEntry, this), this.reset(!0); } function values(iterable) { if (iterable) { var iteratorMethod = iterable[iteratorSymbol]; if (iteratorMethod) return iteratorMethod.call(iterable); if ("function" == typeof iterable.next) return iterable; if (!isNaN(iterable.length)) { var i = -1, next = function next() { for (; ++i < iterable.length;) { if (hasOwn.call(iterable, i)) return next.value = iterable[i], next.done = !1, next; } return next.value = undefined, next.done = !0, next; }; return next.next = next; } } return { next: doneResult }; } function doneResult() { return { value: undefined, done: !0 }; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, defineProperty(Gp, "constructor", { value: GeneratorFunctionPrototype, configurable: !0 }), defineProperty(GeneratorFunctionPrototype, "constructor", { value: GeneratorFunction, configurable: !0 }), GeneratorFunction.displayName = define(GeneratorFunctionPrototype, toStringTagSymbol, "GeneratorFunction"), exports.isGeneratorFunction = function (genFun) { var ctor = "function" == typeof genFun && genFun.constructor; return !!ctor && (ctor === GeneratorFunction || "GeneratorFunction" === (ctor.displayName || ctor.name)); }, exports.mark = function (genFun) { return Object.setPrototypeOf ? Object.setPrototypeOf(genFun, GeneratorFunctionPrototype) : (genFun.__proto__ = GeneratorFunctionPrototype, define(genFun, toStringTagSymbol, "GeneratorFunction")), genFun.prototype = Object.create(Gp), genFun; }, exports.awrap = function (arg) { return { __await: arg }; }, defineIteratorMethods(AsyncIterator.prototype), define(AsyncIterator.prototype, asyncIteratorSymbol, function () { return this; }), exports.AsyncIterator = AsyncIterator, exports.async = function (innerFn, outerFn, self, tryLocsList, PromiseImpl) { void 0 === PromiseImpl && (PromiseImpl = Promise); var iter = new AsyncIterator(wrap(innerFn, outerFn, self, tryLocsList), PromiseImpl); return exports.isGeneratorFunction(outerFn) ? iter : iter.next().then(function (result) { return result.done ? result.value : iter.next(); }); }, defineIteratorMethods(Gp), define(Gp, toStringTagSymbol, "Generator"), define(Gp, iteratorSymbol, function () { return this; }), define(Gp, "toString", function () { return "[object Generator]"; }), exports.keys = function (val) { var object = Object(val), keys = []; for (var key in object) { keys.push(key); } return keys.reverse(), function next() { for (; keys.length;) { var key = keys.pop(); if (key in object) return next.value = key, next.done = !1, next; } return next.done = !0, next; }; }, exports.values = values, Context.prototype = { constructor: Context, reset: function reset(skipTempReset) { if (this.prev = 0, this.next = 0, this.sent = this._sent = undefined, this.done = !1, this.delegate = null, this.method = "next", this.arg = undefined, this.tryEntries.forEach(resetTryEntry), !skipTempReset) for (var name in this) { "t" === name.charAt(0) && hasOwn.call(this, name) && !isNaN(+name.slice(1)) && (this[name] = undefined); } }, stop: function stop() { this.done = !0; var rootRecord = this.tryEntries[0].completion; if ("throw" === rootRecord.type) throw rootRecord.arg; return this.rval; }, dispatchException: function dispatchException(exception) { if (this.done) throw exception; var context = this; function handle(loc, caught) { return record.type = "throw", record.arg = exception, context.next = loc, caught && (context.method = "next", context.arg = undefined), !!caught; } for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i], record = entry.completion; if ("root" === entry.tryLoc) return handle("end"); if (entry.tryLoc <= this.prev) { var hasCatch = hasOwn.call(entry, "catchLoc"), hasFinally = hasOwn.call(entry, "finallyLoc"); if (hasCatch && hasFinally) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } else if (hasCatch) { if (this.prev < entry.catchLoc) return handle(entry.catchLoc, !0); } else { if (!hasFinally) throw new Error("try statement without catch or finally"); if (this.prev < entry.finallyLoc) return handle(entry.finallyLoc); } } } }, abrupt: function abrupt(type, arg) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc <= this.prev && hasOwn.call(entry, "finallyLoc") && this.prev < entry.finallyLoc) { var finallyEntry = entry; break; } } finallyEntry && ("break" === type || "continue" === type) && finallyEntry.tryLoc <= arg && arg <= finallyEntry.finallyLoc && (finallyEntry = null); var record = finallyEntry ? finallyEntry.completion : {}; return record.type = type, record.arg = arg, finallyEntry ? (this.method = "next", this.next = finallyEntry.finallyLoc, ContinueSentinel) : this.complete(record); }, complete: function complete(record, afterLoc) { if ("throw" === record.type) throw record.arg; return "break" === record.type || "continue" === record.type ? this.next = record.arg : "return" === record.type ? (this.rval = this.arg = record.arg, this.method = "return", this.next = "end") : "normal" === record.type && afterLoc && (this.next = afterLoc), ContinueSentinel; }, finish: function finish(finallyLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.finallyLoc === finallyLoc) return this.complete(entry.completion, entry.afterLoc), resetTryEntry(entry), ContinueSentinel; } }, "catch": function _catch(tryLoc) { for (var i = this.tryEntries.length - 1; i >= 0; --i) { var entry = this.tryEntries[i]; if (entry.tryLoc === tryLoc) { var record = entry.completion; if ("throw" === record.type) { var thrown = record.arg; resetTryEntry(entry); } return thrown; } } throw new Error("illegal catch attempt"); }, delegateYield: function delegateYield(iterable, resultName, nextLoc) { return this.delegate = { iterator: values(iterable), resultName: resultName, nextLoc: nextLoc }, "next" === this.method && (this.arg = undefined), ContinueSentinel; } }, exports; }
-function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) { try { var info = gen[key](arg); var value = info.value; } catch (error) { reject(error); return; } if (info.done) { resolve(value); } else { Promise.resolve(value).then(_next, _throw); } }
-function _asyncToGenerator(fn) { return function () { var self = this, args = arguments; return new Promise(function (resolve, reject) { var gen = fn.apply(self, args); function _next(value) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value); } function _throw(err) { asyncGeneratorStep(gen, resolve, reject, _next, _throw, "throw", err); } _next(undefined); }); }; }
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, _toPropertyKey(descriptor.key), descriptor); } }
-function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
-function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
-function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
-function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
 (function e(t, n, r) {
   function s(o, u) {
     if (!n[o]) {
@@ -51,9 +25,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     return n[o].exports;
   }
   var i = typeof require == "function" && require;
-  for (var o = 0; o < r.length; o++) {
-    s(r[o]);
-  }
+  for (var o = 0; o < r.length; o++) s(r[o]);
   return s;
 })({
   1: [function (_dereq_, module, exports) {
@@ -183,9 +155,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var index = toAbsoluteIndex(aLen > 1 ? arguments[1] : undefined, length);
       var end = aLen > 2 ? arguments[2] : undefined;
       var endPos = end === undefined ? length : toAbsoluteIndex(end, length);
-      while (endPos > index) {
-        O[index++] = value;
-      }
+      while (endPos > index) O[index++] = value;
       return O;
     };
   }, {
@@ -222,10 +192,8 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           // eslint-disable-next-line no-self-compare
           if (value != value) return true;
           // Array#indexOf ignores holes, Array#includes - not
-        } else for (; length > index; index++) {
-          if (IS_INCLUDES || index in O) {
-            if (O[index] === el) return IS_INCLUDES || index || 0;
-          }
+        } else for (; length > index; index++) if (IS_INCLUDES || index in O) {
+          if (O[index] === el) return IS_INCLUDES || index || 0;
         }
         return !IS_INCLUDES && -1;
       };
@@ -264,30 +232,27 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var index = 0;
         var result = IS_MAP ? create($this, length) : IS_FILTER ? create($this, 0) : undefined;
         var val, res;
-        for (; length > index; index++) {
-          if (NO_HOLES || index in self) {
-            val = self[index];
-            res = f(val, index, O);
-            if (TYPE) {
-              if (IS_MAP) result[index] = res; // map
-              else if (res) switch (TYPE) {
-                case 3:
-                  return true;
-                // some
-                case 5:
-                  return val;
-                // find
-                case 6:
-                  return index;
-                // findIndex
-                case 2:
-                  result.push(val);
-                // filter
-              } else if (IS_EVERY) return false; // every
-            }
+        for (; length > index; index++) if (NO_HOLES || index in self) {
+          val = self[index];
+          res = f(val, index, O);
+          if (TYPE) {
+            if (IS_MAP) result[index] = res; // map
+            else if (res) switch (TYPE) {
+              case 3:
+                return true;
+              // some
+              case 5:
+                return val;
+              // find
+              case 6:
+                return index;
+              // findIndex
+              case 2:
+                result.push(val);
+              // filter
+            } else if (IS_EVERY) return false; // every
           }
         }
-
         return IS_FIND_INDEX ? -1 : IS_SOME || IS_EVERY ? IS_EVERY : result;
       };
     };
@@ -321,10 +286,8 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           throw TypeError('Reduce of empty array with no initial value');
         }
       }
-      for (; isRight ? index >= 0 : length > index; index += i) {
-        if (index in self) {
-          memo = callbackfn(memo, self[index], index, O);
-        }
+      for (; isRight ? index >= 0 : length > index; index += i) if (index in self) {
+        memo = callbackfn(memo, self[index], index, O);
       }
       return memo;
     };
@@ -373,11 +336,9 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var invoke = _dereq_(46);
     var arraySlice = [].slice;
     var factories = {};
-    var construct = function construct(F, len, args) {
+    var construct = function (F, len, args) {
       if (!(len in factories)) {
-        for (var n = [], i = 0; i < len; i++) {
-          n[i] = 'a[' + i + ']';
-        }
+        for (var n = [], i = 0; i < len; i++) n[i] = 'a[' + i + ']';
         // eslint-disable-next-line no-new-func
         factories[len] = Function('F,a', 'return new F(' + n.join(',') + ')');
       }
@@ -386,8 +347,8 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     module.exports = Function.bind || function bind(that /* , ...args */) {
       var fn = aFunction(this);
       var partArgs = arraySlice.call(arguments, 1);
-      var bound = function bound( /* args... */
-      ) {
+      var bound = function /* args... */
+      () {
         var args = partArgs.concat(arraySlice.call(arguments));
         return this instanceof bound ? construct(fn, args.length, args) : invoke(fn, args, that);
       };
@@ -409,7 +370,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     }()) == 'Arguments';
 
     // fallback for IE11 Script Access Denied error
-    var tryGet = function tryGet(it, key) {
+    var tryGet = function (it, key) {
       try {
         return it[key];
       } catch (e) {/* empty */}
@@ -450,7 +411,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var fastKey = _dereq_(66).fastKey;
     var validate = _dereq_(125);
     var SIZE = DESCRIPTORS ? '_s' : 'size';
-    var getEntry = function getEntry(that, key) {
+    var getEntry = function (that, key) {
       // fast case
       var index = fastKey(key);
       var entry;
@@ -461,7 +422,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       }
     };
     module.exports = {
-      getConstructor: function getConstructor(wrapper, NAME, IS_MAP, ADDER) {
+      getConstructor: function (wrapper, NAME, IS_MAP, ADDER) {
         var C = wrapper(function (that, iterable) {
           anInstance(that, C, NAME, '_i');
           that._t = NAME; // collection type
@@ -485,7 +446,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           },
           // 23.1.3.3 Map.prototype.delete(key)
           // 23.2.3.4 Set.prototype.delete(value)
-          'delete': function _delete(key) {
+          'delete': function (key) {
             var that = validate(this, NAME);
             var entry = getEntry(that, key);
             if (entry) {
@@ -510,9 +471,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             while (entry = entry ? entry.n : this._f) {
               f(entry.v, entry.k, this);
               // revert to the last existing entry
-              while (entry && entry.r) {
-                entry = entry.p;
-              }
+              while (entry && entry.r) entry = entry.p;
             }
           },
           // 23.1.3.7 Map.prototype.has(key)
@@ -522,13 +481,13 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           }
         });
         if (DESCRIPTORS) dP(C.prototype, 'size', {
-          get: function get() {
+          get: function () {
             return validate(this, NAME)[SIZE];
           }
         });
         return C;
       },
-      def: function def(that, key, value) {
+      def: function (that, key, value) {
         var entry = getEntry(that, key);
         var prev, index;
         // change existing entry
@@ -549,7 +508,6 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             // <- next entry
             r: false // <- removed
           };
-
           if (!that._f) that._f = entry;
           if (prev) prev.n = entry;
           that[SIZE]++;
@@ -559,7 +517,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         return that;
       },
       getEntry: getEntry,
-      setStrong: function setStrong(C, NAME, IS_MAP) {
+      setStrong: function (C, NAME, IS_MAP) {
         // add .keys, .values, .entries, [@@iterator]
         // 23.1.3.4, 23.1.3.8, 23.1.3.11, 23.1.3.12, 23.2.3.5, 23.2.3.8, 23.2.3.10, 23.2.3.11
         $iterDefine(C, NAME, function (iterated, kind) {
@@ -571,9 +529,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           var kind = that._k;
           var entry = that._l;
           // revert to the last existing entry
-          while (entry && entry.r) {
-            entry = entry.p;
-          }
+          while (entry && entry.r) entry = entry.p;
           // get next entry
           if (!that._t || !(that._l = entry = entry ? entry.n : that._t._f)) {
             // or finish the iteration
@@ -635,30 +591,30 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var id = 0;
 
     // fallback for uncaught frozen keys
-    var uncaughtFrozenStore = function uncaughtFrozenStore(that) {
+    var uncaughtFrozenStore = function (that) {
       return that._l || (that._l = new UncaughtFrozenStore());
     };
-    var UncaughtFrozenStore = function UncaughtFrozenStore() {
+    var UncaughtFrozenStore = function () {
       this.a = [];
     };
-    var findUncaughtFrozen = function findUncaughtFrozen(store, key) {
+    var findUncaughtFrozen = function (store, key) {
       return arrayFind(store.a, function (it) {
         return it[0] === key;
       });
     };
     UncaughtFrozenStore.prototype = {
-      get: function get(key) {
+      get: function (key) {
         var entry = findUncaughtFrozen(this, key);
         if (entry) return entry[1];
       },
-      has: function has(key) {
+      has: function (key) {
         return !!findUncaughtFrozen(this, key);
       },
-      set: function set(key, value) {
+      set: function (key, value) {
         var entry = findUncaughtFrozen(this, key);
         if (entry) entry[1] = value;else this.a.push([key, value]);
       },
-      'delete': function _delete(key) {
+      'delete': function (key) {
         var index = arrayFindIndex(this.a, function (it) {
           return it[0] === key;
         });
@@ -667,7 +623,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       }
     };
     module.exports = {
-      getConstructor: function getConstructor(wrapper, NAME, IS_MAP, ADDER) {
+      getConstructor: function (wrapper, NAME, IS_MAP, ADDER) {
         var C = wrapper(function (that, iterable) {
           anInstance(that, C, NAME, '_i');
           that._t = NAME; // collection type
@@ -678,7 +634,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         redefineAll(C.prototype, {
           // 23.3.3.2 WeakMap.prototype.delete(key)
           // 23.4.3.3 WeakSet.prototype.delete(value)
-          'delete': function _delete(key) {
+          'delete': function (key) {
             if (!isObject(key)) return false;
             var data = getWeak(key);
             if (data === true) return uncaughtFrozenStore(validate(this, NAME))['delete'](key);
@@ -695,7 +651,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         });
         return C;
       },
-      def: function def(that, key, value) {
+      def: function (that, key, value) {
         var data = getWeak(anObject(key), true);
         if (data === true) uncaughtFrozenStore(that).set(key, value);else data[that._i] = value;
         return that;
@@ -734,7 +690,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var ADDER = IS_MAP ? 'set' : 'add';
       var proto = C && C.prototype;
       var O = {};
-      var fixMethod = function fixMethod(KEY) {
+      var fixMethod = function (KEY) {
         var fn = proto[KEY];
         redefine(proto, KEY, KEY == 'delete' ? function (a) {
           return IS_WEAK && !isObject(a) ? false : fn.call(this, a === 0 ? 0 : a);
@@ -774,9 +730,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           // V8 ~ Chromium 42- fails only with 5+ elements
           var $instance = new C();
           var index = 5;
-          while (index--) {
-            $instance[ADDER](index, index);
-          }
+          while (index--) $instance[ADDER](index, index);
           return !$instance.has(-0);
         });
         if (!ACCEPT_ITERABLES) {
@@ -871,7 +825,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var fails = _dereq_(35);
     var getTime = Date.prototype.getTime;
     var $toISOString = Date.prototype.toISOString;
-    var lz = function lz(num) {
+    var lz = function (num) {
       return num > 9 ? num : '0' + num;
     };
 
@@ -916,7 +870,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     // Thank's IE8 for his funny defineProperty
     module.exports = !_dereq_(35)(function () {
       return Object.defineProperty({}, 'a', {
-        get: function get() {
+        get: function () {
           return 7;
         }
       }).a != 7;
@@ -953,9 +907,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var isEnum = pIE.f;
         var i = 0;
         var key;
-        while (symbols.length > i) {
-          if (isEnum.call(it, key = symbols[i++])) result.push(key);
-        }
+        while (symbols.length > i) if (isEnum.call(it, key = symbols[i++])) result.push(key);
       }
       return result;
     };
@@ -971,7 +923,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var redefine = _dereq_(94);
     var ctx = _dereq_(25);
     var PROTOTYPE = 'prototype';
-    var $export = function $export(type, name, source) {
+    var $export = function (type, name, source) {
       var IS_FORCED = type & $export.F;
       var IS_GLOBAL = type & $export.G;
       var IS_STATIC = type & $export.S;
@@ -1213,7 +1165,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
   44: [function (_dereq_, module, exports) {
     module.exports = !_dereq_(29) && !_dereq_(35)(function () {
       return Object.defineProperty(_dereq_(30)('div'), 'a', {
-        get: function get() {
+        get: function () {
           return 7;
         }
       }).a != 7;
@@ -1300,7 +1252,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
   }],
   51: [function (_dereq_, module, exports) {
     module.exports = function (it) {
-      return _typeof(it) === 'object' ? it !== null : typeof it === 'function';
+      return typeof it === 'object' ? it !== null : typeof it === 'function';
     };
   }, {}],
   52: [function (_dereq_, module, exports) {
@@ -1375,12 +1327,12 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var FF_ITERATOR = '@@iterator';
     var KEYS = 'keys';
     var VALUES = 'values';
-    var returnThis = function returnThis() {
+    var returnThis = function () {
       return this;
     };
     module.exports = function (Base, NAME, Constructor, next, DEFAULT, IS_SET, FORCED) {
       $iterCreate(Constructor, NAME, next);
-      var getMethod = function getMethod(kind) {
+      var getMethod = function (kind) {
         if (!BUGGY && kind in proto) return proto[kind];
         switch (kind) {
           case KEYS:
@@ -1507,9 +1459,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var length = keys.length;
       var index = 0;
       var key;
-      while (length > index) {
-        if (O[key = keys[index++]] === el) return key;
-      }
+      while (length > index) if (O[key = keys[index++]] === el) return key;
     };
   }, {
     "117": 117,
@@ -1537,7 +1487,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var EPSILON32 = pow(2, -23);
     var MAX32 = pow(2, 127) * (2 - EPSILON32);
     var MIN32 = pow(2, -126);
-    var roundTiesToEven = function roundTiesToEven(n) {
+    var roundTiesToEven = function (n) {
       return n + 1 / EPSILON - 1 / EPSILON;
     };
     module.exports = Math.fround || function fround(x) {
@@ -1597,7 +1547,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var FREEZE = !_dereq_(35)(function () {
       return isExtensible(Object.preventExtensions({}));
     });
-    var setMeta = function setMeta(it) {
+    var setMeta = function (it) {
       setDesc(it, META, {
         value: {
           i: 'O' + ++id,
@@ -1606,10 +1556,9 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         }
       });
     };
-
-    var fastKey = function fastKey(it, create) {
+    var fastKey = function (it, create) {
       // return primitive with prefix
-      if (!isObject(it)) return _typeof(it) == 'symbol' ? it : (typeof it == 'string' ? 'S' : 'P') + it;
+      if (!isObject(it)) return typeof it == 'symbol' ? it : (typeof it == 'string' ? 'S' : 'P') + it;
       if (!has(it, META)) {
         // can't set metadata to uncaught frozen object
         if (!isExtensible(it)) return 'F';
@@ -1621,7 +1570,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       }
       return it[META].i;
     };
-    var getWeak = function getWeak(it, create) {
+    var getWeak = function (it, create) {
       if (!has(it, META)) {
         // can't set metadata to uncaught frozen object
         if (!isExtensible(it)) return true;
@@ -1634,7 +1583,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       return it[META].w;
     };
     // add metadata on freeze-family methods calling
-    var onFreeze = function onFreeze(it) {
+    var onFreeze = function (it) {
       if (FREEZE && meta.NEED && isExtensible(it) && !has(it, META)) setMeta(it);
       return it;
     };
@@ -1657,7 +1606,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var $export = _dereq_(33);
     var shared = _dereq_(103)('metadata');
     var store = shared.store || (shared.store = new (_dereq_(266))());
-    var getOrCreateMetadataMap = function getOrCreateMetadataMap(target, targetKey, create) {
+    var getOrCreateMetadataMap = function (target, targetKey, create) {
       var targetMetadata = store.get(target);
       if (!targetMetadata) {
         if (!create) return undefined;
@@ -1670,18 +1619,18 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       }
       return keyMetadata;
     };
-    var ordinaryHasOwnMetadata = function ordinaryHasOwnMetadata(MetadataKey, O, P) {
+    var ordinaryHasOwnMetadata = function (MetadataKey, O, P) {
       var metadataMap = getOrCreateMetadataMap(O, P, false);
       return metadataMap === undefined ? false : metadataMap.has(MetadataKey);
     };
-    var ordinaryGetOwnMetadata = function ordinaryGetOwnMetadata(MetadataKey, O, P) {
+    var ordinaryGetOwnMetadata = function (MetadataKey, O, P) {
       var metadataMap = getOrCreateMetadataMap(O, P, false);
       return metadataMap === undefined ? undefined : metadataMap.get(MetadataKey);
     };
-    var ordinaryDefineOwnMetadata = function ordinaryDefineOwnMetadata(MetadataKey, MetadataValue, O, P) {
+    var ordinaryDefineOwnMetadata = function (MetadataKey, MetadataValue, O, P) {
       getOrCreateMetadataMap(O, P, true).set(MetadataKey, MetadataValue);
     };
-    var ordinaryOwnMetadataKeys = function ordinaryOwnMetadataKeys(target, targetKey) {
+    var ordinaryOwnMetadataKeys = function (target, targetKey) {
       var metadataMap = getOrCreateMetadataMap(target, targetKey, false);
       var keys = [];
       if (metadataMap) metadataMap.forEach(function (_, key) {
@@ -1689,10 +1638,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       });
       return keys;
     };
-    var toMetaKey = function toMetaKey(it) {
-      return it === undefined || _typeof(it) == 'symbol' ? it : String(it);
+    var toMetaKey = function (it) {
+      return it === undefined || typeof it == 'symbol' ? it : String(it);
     };
-    var exp = function exp(O) {
+    var exp = function (O) {
       $export($export.S, 'Reflect', O);
     };
     module.exports = {
@@ -1720,7 +1669,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var isNode = _dereq_(18)(process) == 'process';
     module.exports = function () {
       var head, last, notify;
-      var flush = function flush() {
+      var flush = function () {
         var parent, fn;
         if (isNode && (parent = process.domain)) parent.exit();
         while (head) {
@@ -1739,7 +1688,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
 
       // Node.js
       if (isNode) {
-        notify = function notify() {
+        notify = function () {
           process.nextTick(flush);
         };
         // browsers with MutationObserver
@@ -1749,13 +1698,13 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         new Observer(flush).observe(node, {
           characterData: true
         }); // eslint-disable-line no-new
-        notify = function notify() {
+        notify = function () {
           node.data = toggle = !toggle;
         };
         // environments with maybe non-completely correct, but existent Promise
       } else if (Promise && Promise.resolve) {
         var promise = Promise.resolve();
-        notify = function notify() {
+        notify = function () {
           promise.then(flush);
         };
         // for other environments - macrotask based on:
@@ -1765,7 +1714,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         // - onreadystatechange
         // - setTimeout
       } else {
-        notify = function notify() {
+        notify = function () {
           // strange IE + webpack dev server bug - use .call(global)
           macrotask.call(global, flush);
         };
@@ -1845,9 +1794,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var length = keys.length;
         var j = 0;
         var key;
-        while (length > j) {
-          if (isEnum.call(S, key = keys[j++])) T[key] = S[key];
-        }
+        while (length > j) if (isEnum.call(S, key = keys[j++])) T[key] = S[key];
       }
       return T;
     } : $assign;
@@ -1865,11 +1812,11 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var dPs = _dereq_(73);
     var enumBugKeys = _dereq_(31);
     var IE_PROTO = _dereq_(102)('IE_PROTO');
-    var Empty = function Empty() {/* empty */};
+    var Empty = function () {/* empty */};
     var PROTOTYPE = 'prototype';
 
     // Create object with fake `null` prototype: use iframe Object with cleared prototype
-    var _createDict = function createDict() {
+    var createDict = function () {
       // Thrash, waste and sodomy: IE GC bug
       var iframe = _dereq_(30)('iframe');
       var i = enumBugKeys.length;
@@ -1885,11 +1832,9 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       iframeDocument.open();
       iframeDocument.write(lt + 'script' + gt + 'document.F=Object' + lt + '/script' + gt);
       iframeDocument.close();
-      _createDict = iframeDocument.F;
-      while (i--) {
-        delete _createDict[PROTOTYPE][enumBugKeys[i]];
-      }
-      return _createDict();
+      createDict = iframeDocument.F;
+      while (i--) delete createDict[PROTOTYPE][enumBugKeys[i]];
+      return createDict();
     };
     module.exports = Object.create || function create(O, Properties) {
       var result;
@@ -1899,7 +1844,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         Empty[PROTOTYPE] = null;
         // add "__proto__" for Object.getPrototypeOf polyfill
         result[IE_PROTO] = O;
-      } else result = _createDict();
+      } else result = createDict();
       return Properties === undefined ? result : dPs(result, Properties);
     };
   }, {
@@ -1942,9 +1887,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var length = keys.length;
       var i = 0;
       var P;
-      while (length > i) {
-        dP.f(O, P = keys[i++], Properties[P]);
-      }
+      while (length > i) dP.f(O, P = keys[i++], Properties[P]);
       return O;
     };
   }, {
@@ -1999,8 +1942,8 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var toIObject = _dereq_(117);
     var gOPN = _dereq_(77).f;
     var toString = {}.toString;
-    var windowNames = (typeof window === "undefined" ? "undefined" : _typeof(window)) == 'object' && window && Object.getOwnPropertyNames ? Object.getOwnPropertyNames(window) : [];
-    var getWindowNames = function getWindowNames(it) {
+    var windowNames = typeof window == 'object' && window && Object.getOwnPropertyNames ? Object.getOwnPropertyNames(window) : [];
+    var getWindowNames = function (it) {
       try {
         return gOPN(it);
       } catch (e) {
@@ -2057,14 +2000,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var i = 0;
       var result = [];
       var key;
-      for (key in O) {
-        if (key != IE_PROTO) has(O, key) && result.push(key);
-      }
+      for (key in O) if (key != IE_PROTO) has(O, key) && result.push(key);
       // Don't enum bug & hidden keys
-      while (names.length > i) {
-        if (has(O, key = names[i++])) {
-          ~arrayIndexOf(result, key) || result.push(key);
-        }
+      while (names.length > i) if (has(O, key = names[i++])) {
+        ~arrayIndexOf(result, key) || result.push(key);
       }
       return result;
     };
@@ -2118,10 +2057,8 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var i = 0;
         var result = [];
         var key;
-        while (length > i) {
-          if (isEnum.call(O, key = keys[i++])) {
-            result.push(isEntries ? [key, O[key]] : O[key]);
-          }
+        while (length > i) if (isEnum.call(O, key = keys[i++])) {
+          result.push(isEntries ? [key, O[key]] : O[key]);
         }
         return result;
       };
@@ -2189,9 +2126,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var i = 0;
       var _ = path._;
       var holder = false;
-      while (length > i) {
-        if ((pargs[i] = arguments[i++]) === _) holder = true;
-      }
+      while (length > i) if ((pargs[i] = arguments[i++]) === _) holder = true;
       return function /* ...args */
       () {
         var that = this;
@@ -2201,12 +2136,8 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var args;
         if (!holder && !aLen) return invoke(fn, pargs, that);
         args = pargs.slice();
-        if (holder) for (; length > j; j++) {
-          if (args[j] === _) args[j] = arguments[k++];
-        }
-        while (aLen > k) {
-          args.push(arguments[k++]);
-        }
+        if (holder) for (; length > j; j++) if (args[j] === _) args[j] = arguments[k++];
+        while (aLen > k) args.push(arguments[k++]);
         return invoke(fn, args, that);
       };
     };
@@ -2259,9 +2190,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
   93: [function (_dereq_, module, exports) {
     var redefine = _dereq_(94);
     module.exports = function (target, src, safe) {
-      for (var key in src) {
-        redefine(target, key, src[key], safe);
-      }
+      for (var key in src) redefine(target, key, src[key], safe);
       return target;
     };
   }, {
@@ -2368,9 +2297,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         of: function of() {
           var length = arguments.length;
           var A = Array(length);
-          while (length--) {
-            A[length] = arguments[length];
-          }
+          while (length--) A[length] = arguments[length];
           return new this(A);
         }
       });
@@ -2383,7 +2310,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     /* eslint-disable no-proto */
     var isObject = _dereq_(51);
     var anObject = _dereq_(7);
-    var check = function check(O, proto) {
+    var check = function (O, proto) {
       anObject(O);
       if (!isObject(proto) && proto !== null) throw TypeError(proto + ": can't set as prototype!");
     };
@@ -2423,7 +2350,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var C = global[KEY];
       if (DESCRIPTORS && C && !C[SPECIES]) dP.f(C, SPECIES, {
         configurable: true,
-        get: function get() {
+        get: function () {
           return this;
         }
       });
@@ -2535,7 +2462,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var defined = _dereq_(28);
     var quot = /"/g;
     // B.2.3.2.1 CreateHTML(string, tag, attribute, value)
-    var createHTML = function createHTML(string, tag, attribute, value) {
+    var createHTML = function (string, tag, attribute, value) {
       var S = String(defined(string));
       var p1 = '<' + tag;
       if (attribute !== '') p1 += ' ' + attribute + '="' + String(value).replace(quot, '&quot;') + '"';
@@ -2585,9 +2512,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var res = '';
       var n = toInteger(count);
       if (n < 0 || n == Infinity) throw RangeError("Count can't be negative");
-      for (; n > 0; (n >>>= 1) && (str += str)) {
-        if (n & 1) res += str;
-      }
+      for (; n > 0; (n >>>= 1) && (str += str)) if (n & 1) res += str;
       return res;
     };
   }, {
@@ -2600,10 +2525,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var fails = _dereq_(35);
     var spaces = _dereq_(112);
     var space = '[' + spaces + ']';
-    var non = "\u200B\x85";
+    var non = '\u200b\u0085';
     var ltrim = RegExp('^' + space + space + '*');
     var rtrim = RegExp(space + space + '*$');
-    var exporter = function exporter(KEY, exec, ALIAS) {
+    var exporter = function (KEY, exec, ALIAS) {
       var exp = {};
       var FORCE = fails(function () {
         return !!spaces[KEY]() || non[KEY]() != non;
@@ -2630,7 +2555,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     "35": 35
   }],
   112: [function (_dereq_, module, exports) {
-    module.exports = "\t\n\x0B\f\r \xA0\u1680\u180E\u2000\u2001\u2002\u2003" + "\u2004\u2005\u2006\u2007\u2008\u2009\u200A\u202F\u205F\u3000\u2028\u2029\uFEFF";
+    module.exports = '\x09\x0A\x0B\x0C\x0D\x20\xA0\u1680\u180E\u2000\u2001\u2002\u2003' + '\u2004\u2005\u2006\u2007\u2008\u2009\u200A\u202F\u205F\u3000\u2028\u2029\uFEFF';
   }, {}],
   113: [function (_dereq_, module, exports) {
     var ctx = _dereq_(25);
@@ -2647,7 +2572,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var queue = {};
     var ONREADYSTATECHANGE = 'onreadystatechange';
     var defer, channel, port;
-    var run = function run() {
+    var run = function () {
       var id = +this;
       // eslint-disable-next-line no-prototype-builtins
       if (queue.hasOwnProperty(id)) {
@@ -2656,7 +2581,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         fn();
       }
     };
-    var listener = function listener(event) {
+    var listener = function (event) {
       run.call(event.data);
     };
     // Node.js 0.9+ & IE10+ has setImmediate, otherwise:
@@ -2664,9 +2589,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       setTask = function setImmediate(fn) {
         var args = [];
         var i = 1;
-        while (arguments.length > i) {
-          args.push(arguments[i++]);
-        }
+        while (arguments.length > i) args.push(arguments[i++]);
         queue[++counter] = function () {
           // eslint-disable-next-line no-new-func
           invoke(typeof fn == 'function' ? fn : Function(fn), args);
@@ -2679,12 +2602,12 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       };
       // Node.js 0.8-
       if (_dereq_(18)(process) == 'process') {
-        defer = function defer(id) {
+        defer = function (id) {
           process.nextTick(ctx(run, id, 1));
         };
         // Sphere (JS game engine) Dispatch API
       } else if (Dispatch && Dispatch.now) {
-        defer = function defer(id) {
+        defer = function (id) {
           Dispatch.now(ctx(run, id, 1));
         };
         // Browsers with MessageChannel, includes WebWorkers
@@ -2696,13 +2619,13 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         // Browsers with postMessage, skip WebWorkers
         // IE8 has postMessage, but it's sync & typeof its postMessage is 'object'
       } else if (global.addEventListener && typeof postMessage == 'function' && !global.importScripts) {
-        defer = function defer(id) {
+        defer = function (id) {
           global.postMessage(id + '', '*');
         };
         global.addEventListener('message', listener, false);
         // IE8-
       } else if (ONREADYSTATECHANGE in cel('script')) {
-        defer = function defer(id) {
+        defer = function (id) {
           html.appendChild(cel('script'))[ONREADYSTATECHANGE] = function () {
             html.removeChild(this);
             run.call(id);
@@ -2710,7 +2633,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         };
         // Rest old browsers
       } else {
-        defer = function defer(id) {
+        defer = function (id) {
           setTimeout(ctx(run, id, 1), 0);
         };
       }
@@ -2898,36 +2821,34 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var FORCED_SET = !!Uint8Array && !!Uint8Array[PROTOTYPE].set && fails(function () {
         new Uint8Array(1).set({});
       });
-      var toOffset = function toOffset(it, BYTES) {
+      var toOffset = function (it, BYTES) {
         var offset = toInteger(it);
         if (offset < 0 || offset % BYTES) throw RangeError('Wrong offset!');
         return offset;
       };
-      var validate = function validate(it) {
+      var validate = function (it) {
         if (isObject(it) && TYPED_ARRAY in it) return it;
         throw TypeError(it + ' is not a typed array!');
       };
-      var allocate = function allocate(C, length) {
+      var allocate = function (C, length) {
         if (!(isObject(C) && TYPED_CONSTRUCTOR in C)) {
           throw TypeError('It is not a typed array constructor!');
         }
         return new C(length);
       };
-      var speciesFromList = function speciesFromList(O, list) {
+      var speciesFromList = function (O, list) {
         return fromList(speciesConstructor(O, O[DEF_CONSTRUCTOR]), list);
       };
-      var fromList = function fromList(C, list) {
+      var fromList = function (C, list) {
         var index = 0;
         var length = list.length;
         var result = allocate(C, length);
-        while (length > index) {
-          result[index] = list[index++];
-        }
+        while (length > index) result[index] = list[index++];
         return result;
       };
-      var addGetter = function addGetter(it, key, internal) {
+      var addGetter = function (it, key, internal) {
         dP(it, key, {
-          get: function get() {
+          get: function () {
             return this._d[internal];
           }
         });
@@ -2951,14 +2872,12 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         }
         return result;
       };
-      var $of = function of( /* ...items */
+      var $of = function of(/* ...items */
       ) {
         var index = 0;
         var length = arguments.length;
         var result = allocate(this, length);
-        while (length > index) {
-          result[index] = arguments[index++];
-        }
+        while (length > index) result[index] = arguments[index++];
         return result;
       };
 
@@ -3054,9 +2973,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var len = toLength(src.length);
         var index = 0;
         if (len + offset > length) throw RangeError(WRONG_LENGTH);
-        while (index < len) {
-          this[offset + index] = src[index++];
-        }
+        while (index < len) this[offset + index] = src[index++];
       };
       var $iterators = {
         entries: function entries() {
@@ -3069,8 +2986,8 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           return arrayValues.call(validate(this));
         }
       };
-      var isTAIndex = function isTAIndex(target, key) {
-        return isObject(target) && target[TYPED_ARRAY] && _typeof(key) != 'symbol' && key in target && String(+key) == String(key);
+      var isTAIndex = function (target, key) {
+        return isObject(target) && target[TYPED_ARRAY] && typeof key != 'symbol' && key in target && String(+key) == String(key);
       };
       var $getDesc = function getOwnPropertyDescriptor(target, key) {
         return isTAIndex(target, key = toPrimitive(key, true)) ? propertyDesc(2, target[key]) : gOPD(target, key);
@@ -3105,7 +3022,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       redefineAll($TypedArrayPrototype$, {
         slice: $slice,
         set: $set,
-        constructor: function constructor() {/* noop */},
+        constructor: function () {/* noop */},
         toString: arrayToString,
         toLocaleString: $toLocaleString
       });
@@ -3114,7 +3031,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       addGetter($TypedArrayPrototype$, 'byteLength', 'l');
       addGetter($TypedArrayPrototype$, 'length', 'e');
       dP($TypedArrayPrototype$, TAG, {
-        get: function get() {
+        get: function () {
           return this[TYPED_ARRAY];
         }
       });
@@ -3131,21 +3048,21 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var FORCED = !TypedArray || !$typed.ABV;
         var O = {};
         var TypedArrayPrototype = TypedArray && TypedArray[PROTOTYPE];
-        var getter = function getter(that, index) {
+        var getter = function (that, index) {
           var data = that._d;
           return data.v[GETTER](index * BYTES + data.o, LITTLE_ENDIAN);
         };
-        var setter = function setter(that, index, value) {
+        var setter = function (that, index, value) {
           var data = that._d;
           if (CLAMPED) value = (value = Math.round(value)) < 0 ? 0 : value > 0xff ? 0xff : value & 0xff;
           data.v[SETTER](index * BYTES + data.o, value, LITTLE_ENDIAN);
         };
-        var addElement = function addElement(that, index) {
+        var addElement = function (that, index) {
           dP(that, index, {
-            get: function get() {
+            get: function () {
               return getter(this, index);
             },
-            set: function set(value) {
+            set: function (value) {
               return setter(this, index, value);
             },
             enumerable: true
@@ -3186,9 +3103,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
               e: length,
               v: new $DataView(buffer)
             });
-            while (index < length) {
-              addElement(that, index++);
-            }
+            while (index < length) addElement(that, index++);
           });
           TypedArrayPrototype = TypedArray[PROTOTYPE] = create($TypedArrayPrototype$);
           hide(TypedArrayPrototype, 'constructor', TypedArray);
@@ -3229,7 +3144,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         hide(TypedArrayPrototype, DEF_CONSTRUCTOR, TypedArray);
         if (CLAMPED ? new TypedArray(1)[TAG] != NAME : !(TAG in TypedArrayPrototype)) {
           dP(TypedArrayPrototype, TAG, {
-            get: function get() {
+            get: function () {
               return NAME;
             }
           });
@@ -3394,14 +3309,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           e = 0;
         }
       }
-      for (; mLen >= 8; buffer[i++] = m & 255, m /= 256, mLen -= 8) {
-        ;
-      }
+      for (; mLen >= 8; buffer[i++] = m & 255, m /= 256, mLen -= 8);
       e = e << mLen | m;
       eLen += mLen;
-      for (; eLen > 0; buffer[i++] = e & 255, e /= 256, eLen -= 8) {
-        ;
-      }
+      for (; eLen > 0; buffer[i++] = e & 255, e /= 256, eLen -= 8);
       buffer[--i] |= s * 128;
       return buffer;
     }
@@ -3415,15 +3326,11 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var e = s & 127;
       var m;
       s >>= 7;
-      for (; nBits > 0; e = e * 256 + buffer[i], i--, nBits -= 8) {
-        ;
-      }
+      for (; nBits > 0; e = e * 256 + buffer[i], i--, nBits -= 8);
       m = e & (1 << -nBits) - 1;
       e >>= -nBits;
       nBits += mLen;
-      for (; nBits > 0; m = m * 256 + buffer[i], i--, nBits -= 8) {
-        ;
-      }
+      for (; nBits > 0; m = m * 256 + buffer[i], i--, nBits -= 8);
       if (e === 0) {
         e = 1 - eBias;
       } else if (e === eMax) {
@@ -3454,7 +3361,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     }
     function addGetter(C, key, internal) {
       dP(C[PROTOTYPE], key, {
-        get: function get() {
+        get: function () {
           return this[internal];
         }
       });
@@ -3475,9 +3382,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var store = view[$BUFFER]._b;
       var start = intIndex + view[$OFFSET];
       var pack = conversion(+value);
-      for (var i = 0; i < bytes; i++) {
-        store[start + i] = pack[isLittleEndian ? i : bytes - i - 1];
-      }
+      for (var i = 0; i < bytes; i++) store[start + i] = pack[isLittleEndian ? i : bytes - i - 1];
     }
     if (!$typed.ABV) {
       $ArrayBuffer = function ArrayBuffer(length) {
@@ -3685,10 +3590,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
   128: [function (_dereq_, module, exports) {
     var store = _dereq_(103)('wks');
     var uid = _dereq_(124);
-    var _Symbol = _dereq_(40).Symbol;
-    var USE_SYMBOL = typeof _Symbol == 'function';
+    var Symbol = _dereq_(40).Symbol;
+    var USE_SYMBOL = typeof Symbol == 'function';
     var $exports = module.exports = function (name) {
-      return store[name] || (store[name] = USE_SYMBOL && _Symbol[name] || (USE_SYMBOL ? _Symbol : uid)('Symbol.' + name));
+      return store[name] || (store[name] = USE_SYMBOL && Symbol[name] || (USE_SYMBOL ? Symbol : uid)('Symbol.' + name));
     };
     $exports.store = store;
   }, {
@@ -4003,9 +3908,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var index = length - 1;
         if (arguments.length > 1) index = Math.min(index, toInteger(arguments[1]));
         if (index < 0) index = length + index;
-        for (; index >= 0; index--) {
-          if (index in O) if (O[index] === searchElement) return index || 0;
-        }
+        for (; index >= 0; index--) if (index in O) if (O[index] === searchElement) return index || 0;
         return -1;
       }
     });
@@ -4044,14 +3947,12 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       return !(Array.of.call(F) instanceof F);
     }), 'Array', {
       // 22.1.2.3 Array.of( ...items)
-      of: function of( /* ...args */
+      of: function of(/* ...args */
       ) {
         var index = 0;
         var aLen = arguments.length;
         var result = new (typeof this == 'function' ? this : Array)(aLen);
-        while (aLen > index) {
-          createProperty(result, index, arguments[index++]);
-        }
+        while (aLen > index) createProperty(result, index, arguments[index++]);
         result.length = aLen;
         return result;
       }
@@ -4117,9 +4018,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var size = toLength(upTo - start);
         var cloned = Array(size);
         var i = 0;
-        for (; i < size; i++) {
-          cloned[i] = klass == 'String' ? this.charAt(start + i) : this[start + i];
-        }
+        for (; i < size; i++) cloned[i] = klass == 'String' ? this.charAt(start + i) : this[start + i];
         return cloned;
       }
     });
@@ -4185,7 +4084,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     // 20.3.3.1 / 15.9.4.4 Date.now()
     var $export = _dereq_(33);
     $export($export.S, 'Date', {
-      now: function now() {
+      now: function () {
         return new Date().getTime();
       }
     });
@@ -4213,7 +4112,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var toPrimitive = _dereq_(120);
     $export($export.P + $export.F * _dereq_(35)(function () {
       return new Date(NaN).toJSON() !== null || Date.prototype.toJSON.call({
-        toISOString: function toISOString() {
+        toISOString: function () {
           return 1;
         }
       }) !== 1;
@@ -4275,13 +4174,11 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var FunctionProto = Function.prototype;
     // 19.2.3.6 Function.prototype[@@hasInstance](V)
     if (!(HAS_INSTANCE in FunctionProto)) _dereq_(72).f(FunctionProto, HAS_INSTANCE, {
-      value: function value(O) {
+      value: function (O) {
         if (typeof this != 'function' || !isObject(O)) return false;
         if (!isObject(this.prototype)) return O instanceof this;
         // for environment w/o native `@@hasInstance` logic enough `instanceof`, but add this:
-        while (O = getPrototypeOf(O)) {
-          if (this.prototype === O) return true;
-        }
+        while (O = getPrototypeOf(O)) if (this.prototype === O) return true;
         return false;
       }
     });
@@ -4300,7 +4197,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     // 19.2.4.2 name
     NAME in FProto || _dereq_(29) && dP(FProto, NAME, {
       configurable: true,
-      get: function get() {
+      get: function () {
         try {
           return ('' + this).match(nameRE)[1];
         } catch (e) {
@@ -4603,10 +4500,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var proto = $Number.prototype;
     // Opera ~12 has broken Object#toString
     var BROKEN_COF = cof(_dereq_(71)(proto)) == NUMBER;
-    var TRIM = ('trim' in String.prototype);
+    var TRIM = 'trim' in String.prototype;
 
     // 7.1.3 ToNumber(argument)
-    var toNumber = function toNumber(argument) {
+    var toNumber = function (argument) {
       var it = toPrimitive(argument, false);
       if (typeof it == 'string' && it.length > 2) {
         it = TRIM ? it.trim() : $trim(it, 3);
@@ -4791,7 +4688,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var data = [0, 0, 0, 0, 0, 0];
     var ERROR = 'Number.toFixed: incorrect invocation!';
     var ZERO = '0';
-    var multiply = function multiply(n, c) {
+    var multiply = function (n, c) {
       var i = -1;
       var c2 = c;
       while (++i < 6) {
@@ -4800,7 +4697,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         c2 = floor(c2 / 1e7);
       }
     };
-    var divide = function divide(n) {
+    var divide = function (n) {
       var i = 6;
       var c = 0;
       while (--i >= 0) {
@@ -4809,7 +4706,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         c = c % n * 1e7;
       }
     };
-    var numToString = function numToString() {
+    var numToString = function () {
       var i = 6;
       var s = '';
       while (--i >= 0) {
@@ -4820,10 +4717,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       }
       return s;
     };
-    var pow = function pow(x, n, acc) {
+    var pow = function (x, n, acc) {
       return n === 0 ? acc : n % 2 === 1 ? pow(x, n - 1, acc * x) : pow(x * x, n / 2, acc);
     };
-    var log = function log(x) {
+    var log = function (x) {
       var n = 0;
       var x2 = x;
       while (x2 >= 4096) {
@@ -5175,7 +5072,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var process = global.process;
     var $Promise = global[PROMISE];
     var isNode = classof(process) == 'process';
-    var empty = function empty() {/* empty */};
+    var empty = function () {/* empty */};
     var Internal, newGenericPromiseCapability, OwnPromiseCapability, Wrapper;
     var newPromiseCapability = newGenericPromiseCapability = newPromiseCapabilityModule.f;
     var USE_NATIVE = !!function () {
@@ -5197,11 +5094,11 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     } : function (a, b) {
       return a === b;
     };
-    var isThenable = function isThenable(it) {
+    var isThenable = function (it) {
       var then;
       return isObject(it) && typeof (then = it.then) == 'function' ? then : false;
     };
-    var notify = function notify(promise, isReject) {
+    var notify = function (promise, isReject) {
       if (promise._n) return;
       promise._n = true;
       var chain = promise._c;
@@ -5209,7 +5106,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var value = promise._v;
         var ok = promise._s == 1;
         var i = 0;
-        var run = function run(reaction) {
+        var run = function (reaction) {
           var handler = ok ? reaction.ok : reaction.fail;
           var resolve = reaction.resolve;
           var reject = reaction.reject;
@@ -5236,15 +5133,13 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             reject(e);
           }
         };
-        while (chain.length > i) {
-          run(chain[i++]);
-        } // variable length - can't use forEach
+        while (chain.length > i) run(chain[i++]); // variable length - can't use forEach
         promise._c = [];
         promise._n = false;
         if (isReject && !promise._h) onUnhandled(promise);
       });
     };
-    var onUnhandled = function onUnhandled(promise) {
+    var onUnhandled = function (promise) {
       task.call(global, function () {
         var value = promise._v;
         var unhandled = isUnhandled(promise);
@@ -5269,7 +5164,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         if (unhandled && result.e) throw result.v;
       });
     };
-    var isUnhandled = function isUnhandled(promise) {
+    var isUnhandled = function (promise) {
       if (promise._h == 1) return false;
       var chain = promise._a || promise._c;
       var i = 0;
@@ -5280,7 +5175,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       }
       return true;
     };
-    var onHandleUnhandled = function onHandleUnhandled(promise) {
+    var onHandleUnhandled = function (promise) {
       task.call(global, function () {
         var handler;
         if (isNode) {
@@ -5293,7 +5188,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         }
       });
     };
-    var $reject = function $reject(value) {
+    var $reject = function (value) {
       var promise = this;
       if (promise._d) return;
       promise._d = true;
@@ -5303,7 +5198,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       if (!promise._a) promise._a = promise._c.slice();
       notify(promise, true);
     };
-    var $resolve = function $resolve(value) {
+    var $resolve = function (value) {
       var promise = this;
       var then;
       if (promise._d) return;
@@ -5359,7 +5254,6 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         this._h = 0; // <- rejection state, 0 - default, 1 - handled, 2 - unhandled
         this._n = false; // <- notify
       };
-
       Internal.prototype = _dereq_(93)($Promise.prototype, {
         // 25.4.5.3 Promise.prototype.then(onFulfilled, onRejected)
         then: function then(onFulfilled, onRejected) {
@@ -5373,17 +5267,17 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
           return reaction.promise;
         },
         // 25.4.5.1 Promise.prototype.catch(onRejected)
-        'catch': function _catch(onRejected) {
+        'catch': function (onRejected) {
           return this.then(undefined, onRejected);
         }
       });
-      OwnPromiseCapability = function OwnPromiseCapability() {
+      OwnPromiseCapability = function () {
         var promise = new Internal();
         this.promise = promise;
         this.resolve = ctx($resolve, promise, 1);
         this.reject = ctx($reject, promise, 1);
       };
-      newPromiseCapabilityModule.f = newPromiseCapability = function newPromiseCapability(C) {
+      newPromiseCapabilityModule.f = newPromiseCapability = function (C) {
         return sameConstructor($Promise, C) ? new OwnPromiseCapability(C) : newGenericPromiseCapability(C);
       };
     }
@@ -5622,14 +5516,12 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     // 26.1.5 Reflect.enumerate(target)
     var $export = _dereq_(33);
     var anObject = _dereq_(7);
-    var Enumerate = function Enumerate(iterated) {
+    var Enumerate = function (iterated) {
       this._t = anObject(iterated); // target
       this._i = 0; // next index
       var keys = this._k = []; // keys
       var key;
-      for (key in iterated) {
-        keys.push(key);
-      }
+      for (key in iterated) keys.push(key);
     };
     _dereq_(54)(Enumerate, 'Object', function () {
       var that = this;
@@ -5854,20 +5746,18 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var fiU = f === undefined;
         return !tiRE && piRE && p.constructor === $RegExp && fiU ? p : inheritIfRequired(CORRECT_NEW ? new Base(piRE && !fiU ? p.source : p, f) : Base((piRE = p instanceof $RegExp) ? p.source : p, piRE && fiU ? $flags.call(p) : f), tiRE ? this : proto, $RegExp);
       };
-      var proxy = function proxy(key) {
+      var proxy = function (key) {
         key in $RegExp || dP($RegExp, key, {
           configurable: true,
-          get: function get() {
+          get: function () {
             return Base[key];
           },
-          set: function set(it) {
+          set: function (it) {
             Base[key] = it;
           }
         });
       };
-      for (var keys = gOPN(Base), i = 0; keys.length > i;) {
-        proxy(keys[i++]);
-      }
+      for (var keys = gOPN(Base), i = 0; keys.length > i;) proxy(keys[i++]);
       proto.constructor = $RegExp;
       $RegExp.prototype = proto;
       _dereq_(94)(global, 'RegExp', $RegExp);
@@ -5956,7 +5846,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       if ('abbc'[$SPLIT](/(b)*/)[1] == 'c' || 'test'[$SPLIT](/(?:)/, -1)[LENGTH] != 4 || 'ab'[$SPLIT](/(?:ab)*/)[LENGTH] != 2 || '.'[$SPLIT](/(.?)(.?)/)[LENGTH] != 4 || '.'[$SPLIT](/()()/)[LENGTH] > 1 || ''[$SPLIT](/.?/)[LENGTH]) {
         var NPCG = /()??/.exec('')[1] === undefined; // nonparticipating capturing group
         // based on es5-shim implementation, need to rework it
-        $split = function $split(separator, limit) {
+        $split = function (separator, limit) {
           var string = String(this);
           if (separator === undefined && limit === 0) return [];
           // If `separator` is not a regex, use native split
@@ -5978,9 +5868,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
               // Fix browsers whose `exec` methods don't consistently return `undefined` for NPCG
               // eslint-disable-next-line no-loop-func
               if (!NPCG && match[LENGTH] > 1) match[0].replace(separator2, function () {
-                for (i = 1; i < arguments[LENGTH] - 2; i++) {
-                  if (arguments[i] === undefined) match[i] = undefined;
-                }
+                for (i = 1; i < arguments[LENGTH] - 2; i++) if (arguments[i] === undefined) match[i] = undefined;
               });
               if (match[LENGTH] > 1 && match.index < string[LENGTH]) $push.apply(output, match.slice(1));
               lastLength = match[0][LENGTH];
@@ -5989,7 +5877,6 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             }
             if (separatorCopy[LAST_INDEX] === match.index) separatorCopy[LAST_INDEX]++; // Avoid an infinite loop
           }
-
           if (lastLastIndex === string[LENGTH]) {
             if (lastLength || !separatorCopy.test('')) output.push('');
           } else output.push(string.slice(lastLastIndex));
@@ -5997,7 +5884,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         };
         // Chakra, V8
       } else if ('0'[$SPLIT](undefined, 0)[LENGTH]) {
-        $split = function $split(separator, limit) {
+        $split = function (separator, limit) {
           return separator === undefined && limit === 0 ? [] : _split.call(this, separator, limit);
         };
       }
@@ -6021,7 +5908,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var DESCRIPTORS = _dereq_(29);
     var TO_STRING = 'toString';
     var $toString = /./[TO_STRING];
-    var define = function define(fn) {
+    var define = function (fn) {
       _dereq_(94)(RegExp.prototype, TO_STRING, fn, true);
     };
 
@@ -6462,7 +6349,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     // fallback for old Android, https://code.google.com/p/v8/issues/detail?id=687
     var setSymbolDesc = DESCRIPTORS && $fails(function () {
       return _create(dP({}, 'a', {
-        get: function get() {
+        get: function () {
           return dP(this, 'a', {
             value: 7
           }).a;
@@ -6474,13 +6361,13 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       dP(it, key, D);
       if (protoDesc && it !== ObjectProto) dP(ObjectProto, key, protoDesc);
     } : dP;
-    var wrap = function wrap(tag) {
+    var wrap = function (tag) {
       var sym = AllSymbols[tag] = _create($Symbol[PROTOTYPE]);
       sym._k = tag;
       return sym;
     };
-    var isSymbol = USE_NATIVE && _typeof($Symbol.iterator) == 'symbol' ? function (it) {
-      return _typeof(it) == 'symbol';
+    var isSymbol = USE_NATIVE && typeof $Symbol.iterator == 'symbol' ? function (it) {
+      return typeof it == 'symbol';
     } : function (it) {
       return it instanceof $Symbol;
     };
@@ -6509,9 +6396,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       var i = 0;
       var l = keys.length;
       var key;
-      while (l > i) {
-        $defineProperty(it, key = keys[i++], P[key]);
-      }
+      while (l > i) $defineProperty(it, key = keys[i++], P[key]);
       return it;
     };
     var $create = function create(it, P) {
@@ -6554,10 +6439,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
 
     // 19.4.1.1 Symbol([description])
     if (!USE_NATIVE) {
-      $Symbol = function _Symbol2() {
+      $Symbol = function Symbol() {
         if (this instanceof $Symbol) throw TypeError('Symbol is not a constructor!');
         var tag = uid(arguments.length > 0 ? arguments[0] : undefined);
-        var $set = function $set(value) {
+        var $set = function (value) {
           if (this === ObjectProto) $set.call(OPSymbols, value);
           if (has(this, HIDDEN) && has(this[HIDDEN], tag)) this[HIDDEN][tag] = false;
           setSymbolDesc(this, tag, createDesc(1, value));
@@ -6588,15 +6473,11 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     });
     for (var es6Symbols =
       // 19.4.2.2, 19.4.2.3, 19.4.2.4, 19.4.2.6, 19.4.2.8, 19.4.2.9, 19.4.2.10, 19.4.2.11, 19.4.2.12, 19.4.2.13, 19.4.2.14
-      'hasInstance,isConcatSpreadable,iterator,match,replace,search,species,split,toPrimitive,toStringTag,unscopables'.split(','), j = 0; es6Symbols.length > j;) {
-      wks(es6Symbols[j++]);
-    }
-    for (var wellKnownSymbols = $keys(wks.store), k = 0; wellKnownSymbols.length > k;) {
-      wksDefine(wellKnownSymbols[k++]);
-    }
+      'hasInstance,isConcatSpreadable,iterator,match,replace,search,species,split,toPrimitive,toStringTag,unscopables'.split(','), j = 0; es6Symbols.length > j;) wks(es6Symbols[j++]);
+    for (var wellKnownSymbols = $keys(wks.store), k = 0; wellKnownSymbols.length > k;) wksDefine(wellKnownSymbols[k++]);
     $export($export.S + $export.F * !USE_NATIVE, 'Symbol', {
       // 19.4.2.1 Symbol.for(key)
-      'for': function _for(key) {
+      'for': function (key) {
         return has(SymbolRegistry, key += '') ? SymbolRegistry[key] : SymbolRegistry[key] = $Symbol(key);
       },
       // 19.4.2.5 Symbol.keyFor(sym)
@@ -6604,10 +6485,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         if (isSymbol(key)) return keyOf(SymbolRegistry, key);
         throw TypeError(key + ' is not a symbol!');
       },
-      useSetter: function useSetter() {
+      useSetter: function () {
         setter = true;
       },
-      useSimple: function useSimple() {
+      useSimple: function () {
         setter = false;
       }
     });
@@ -6641,12 +6522,10 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var args = [it];
         var i = 1;
         var replacer, $replacer;
-        while (arguments.length > i) {
-          args.push(arguments[i++]);
-        }
+        while (arguments.length > i) args.push(arguments[i++]);
         replacer = args[1];
         if (typeof replacer == 'function') $replacer = replacer;
-        if ($replacer || !isArray(replacer)) replacer = function replacer(key, value) {
+        if ($replacer || !isArray(replacer)) replacer = function (key, value) {
           if ($replacer) value = $replacer.call(this, key, value);
           if (!isSymbol(value)) return value;
         };
@@ -6730,12 +6609,12 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         if ($slice !== undefined && end === undefined) return $slice.call(anObject(this), start); // FF fix
         var len = anObject(this).byteLength;
         var first = toAbsoluteIndex(start, len);
-        var _final = toAbsoluteIndex(end === undefined ? len : end, len);
-        var result = new (speciesConstructor(this, $ArrayBuffer))(toLength(_final - first));
+        var final = toAbsoluteIndex(end === undefined ? len : end, len);
+        var result = new (speciesConstructor(this, $ArrayBuffer))(toLength(final - first));
         var viewS = new $DataView(this);
         var viewT = new $DataView(result);
         var index = 0;
-        while (first < _final) {
+        while (first < final) {
           viewT.setUint8(index++, viewS.getUint8(first++));
         }
         return result;
@@ -6863,7 +6742,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var uncaughtFrozenStore = weak.ufstore;
     var tmp = {};
     var InternalMap;
-    var wrapper = function wrapper(get) {
+    var wrapper = function (get) {
       return function WeakMap() {
         return get(this, arguments.length > 0 ? arguments[0] : undefined);
       };
@@ -6984,7 +6863,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var toInteger = _dereq_(116);
     var arraySpeciesCreate = _dereq_(15);
     $export($export.P, 'Array', {
-      flatten: function flatten( /* depthArg = 1 */
+      flatten: function flatten(/* depthArg = 1 */
       ) {
         var depthArg = arguments[0];
         var O = toObject(this);
@@ -7421,26 +7300,26 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var hide = _dereq_(42);
     var forOf = _dereq_(39);
     var RETURN = forOf.RETURN;
-    var getMethod = function getMethod(fn) {
+    var getMethod = function (fn) {
       return fn == null ? undefined : aFunction(fn);
     };
-    var cleanupSubscription = function cleanupSubscription(subscription) {
+    var cleanupSubscription = function (subscription) {
       var cleanup = subscription._c;
       if (cleanup) {
         subscription._c = undefined;
         cleanup();
       }
     };
-    var subscriptionClosed = function subscriptionClosed(subscription) {
+    var subscriptionClosed = function (subscription) {
       return subscription._o === undefined;
     };
-    var closeSubscription = function closeSubscription(subscription) {
+    var closeSubscription = function (subscription) {
       if (!subscriptionClosed(subscription)) {
         subscription._o = undefined;
         cleanupSubscription(subscription);
       }
     };
-    var Subscription = function Subscription(observer, subscriber) {
+    var Subscription = function (observer, subscriber) {
       anObject(observer);
       this._c = undefined;
       this._o = observer;
@@ -7449,7 +7328,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var cleanup = subscriber(observer);
         var subscription = cleanup;
         if (cleanup != null) {
-          if (typeof cleanup.unsubscribe === 'function') cleanup = function cleanup() {
+          if (typeof cleanup.unsubscribe === 'function') cleanup = function () {
             subscription.unsubscribe();
           };else aFunction(cleanup);
           this._c = cleanup;
@@ -7465,7 +7344,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         closeSubscription(this);
       }
     });
-    var SubscriptionObserver = function SubscriptionObserver(subscription) {
+    var SubscriptionObserver = function (subscription) {
       this._s = subscription;
     };
     SubscriptionObserver.prototype = redefineAll({}, {
@@ -7536,7 +7415,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         return new (core.Promise || global.Promise)(function (resolve, reject) {
           aFunction(fn);
           var subscription = that.subscribe({
-            next: function next(value) {
+            next: function (value) {
               try {
                 return fn(value);
               } catch (e) {
@@ -7583,9 +7462,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         });
       },
       of: function of() {
-        for (var i = 0, l = arguments.length, items = Array(l); i < l;) {
-          items[i] = arguments[i++];
-        }
+        for (var i = 0, l = arguments.length, items = Array(l); i < l;) items[i] = arguments[i++];
         return new (typeof this === 'function' ? this : $Observable)(function (observer) {
           var done = false;
           microtask(function () {
@@ -7634,7 +7511,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var speciesConstructor = _dereq_(104);
     var promiseResolve = _dereq_(91);
     $export($export.P + $export.R, 'Promise', {
-      'finally': function _finally(onFinally) {
+      'finally': function (onFinally) {
         var C = speciesConstructor(this, core.Promise || global.Promise);
         var isFunction = typeof onFinally == 'function';
         return this.then(isFunction ? function (x) {
@@ -7663,7 +7540,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var newPromiseCapability = _dereq_(69);
     var perform = _dereq_(90);
     $export($export.S, 'Promise', {
-      'try': function _try(callbackfn) {
+      'try': function (callbackfn) {
         var promiseCapability = newPromiseCapability.f(this);
         var result = perform(callbackfn);
         (result.e ? promiseCapability.reject : promiseCapability.resolve)(result.v);
@@ -7718,7 +7595,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var getPrototypeOf = _dereq_(79);
     var ordinaryOwnMetadataKeys = metadata.keys;
     var toMetaKey = metadata.key;
-    var ordinaryMetadataKeys = function ordinaryMetadataKeys(O, P) {
+    var ordinaryMetadataKeys = function (O, P) {
       var oKeys = ordinaryOwnMetadataKeys(O, P);
       var parent = getPrototypeOf(O);
       if (parent === null) return oKeys;
@@ -7744,7 +7621,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var ordinaryHasOwnMetadata = metadata.has;
     var ordinaryGetOwnMetadata = metadata.get;
     var toMetaKey = metadata.key;
-    var ordinaryGetMetadata = function ordinaryGetMetadata(MetadataKey, O, P) {
+    var ordinaryGetMetadata = function (MetadataKey, O, P) {
       var hasOwn = ordinaryHasOwnMetadata(MetadataKey, O, P);
       if (hasOwn) return ordinaryGetOwnMetadata(MetadataKey, O, P);
       var parent = getPrototypeOf(O);
@@ -7794,7 +7671,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var getPrototypeOf = _dereq_(79);
     var ordinaryHasOwnMetadata = metadata.has;
     var toMetaKey = metadata.key;
-    var ordinaryHasMetadata = function ordinaryHasMetadata(MetadataKey, O, P) {
+    var ordinaryHasMetadata = function (MetadataKey, O, P) {
       var hasOwn = ordinaryHasOwnMetadata(MetadataKey, O, P);
       if (hasOwn) return true;
       var parent = getPrototypeOf(O);
@@ -7889,7 +7766,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var isRegExp = _dereq_(52);
     var getFlags = _dereq_(37);
     var RegExpProto = RegExp.prototype;
-    var $RegExpStringIterator = function $RegExpStringIterator(regexp, string) {
+    var $RegExpStringIterator = function (regexp, string) {
       this._r = regexp;
       this._s = string;
     };
@@ -8074,9 +7951,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         if (!proto[ITERATOR]) hide(proto, ITERATOR, ArrayValues);
         if (!proto[TO_STRING_TAG]) hide(proto, TO_STRING_TAG, NAME);
         Iterators[NAME] = ArrayValues;
-        if (explicit) for (key in $iterators) {
-          if (!proto[key]) redefine(proto, key, $iterators[key], true);
-        }
+        if (explicit) for (key in $iterators) if (!proto[key]) redefine(proto, key, $iterators[key], true);
       }
     }
   }, {
@@ -8107,7 +7982,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
     var partial = _dereq_(88);
     var navigator = global.navigator;
     var MSIE = !!navigator && /MSIE .\./.test(navigator.userAgent); // <- dirty ie9- check
-    var wrap = function wrap(set) {
+    var wrap = function (set) {
       return MSIE ? function (fn, time /* , ...args */) {
         return set(invoke(partial, [].slice.call(arguments, 2),
         // eslint-disable-next-line no-new-func
@@ -8543,7 +8418,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         var iteratorSymbol = $Symbol.iterator || "@@iterator";
         var asyncIteratorSymbol = $Symbol.asyncIterator || "@@asyncIterator";
         var toStringTagSymbol = $Symbol.toStringTag || "@@toStringTag";
-        var inModule = _typeof(module) === "object";
+        var inModule = typeof module === "object";
         var runtime = global.regeneratorRuntime;
         if (runtime) {
           if (inModule) {
@@ -8676,7 +8551,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             } else {
               var result = record.arg;
               var value = result.value;
-              if (value && _typeof(value) === "object" && hasOwn.call(value, "__await")) {
+              if (value && typeof value === "object" && hasOwn.call(value, "__await")) {
                 return Promise.resolve(value.__await).then(function (value) {
                   invoke("next", value, resolve, reject);
                 }, function (err) {
@@ -8704,7 +8579,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
               }, reject);
             }
           }
-          if (_typeof(global.process) === "object" && global.process.domain) {
+          if (typeof global.process === "object" && global.process.domain) {
             invoke = global.process.domain.bind(invoke);
           }
           var previousPromise;
@@ -8827,7 +8702,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             // method always terminates the yield* loop.
             context.delegate = null;
             if (context.method === "throw") {
-              if (delegate.iterator["return"]) {
+              if (delegate.iterator.return) {
                 // If the delegate iterator has a return method, give it a
                 // chance to clean up.
                 context.method = "return";
@@ -8999,7 +8874,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
         }
         Context.prototype = {
           constructor: Context,
-          reset: function reset(skipTempReset) {
+          reset: function (skipTempReset) {
             this.prev = 0;
             this.next = 0;
             // Resetting context._sent for legacy support of Babel's
@@ -9019,7 +8894,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
               }
             }
           },
-          stop: function stop() {
+          stop: function () {
             this.done = true;
             var rootEntry = this.tryEntries[0];
             var rootRecord = rootEntry.completion;
@@ -9028,7 +8903,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             }
             return this.rval;
           },
-          dispatchException: function dispatchException(exception) {
+          dispatchException: function (exception) {
             if (this.done) {
               throw exception;
             }
@@ -9077,7 +8952,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
               }
             }
           },
-          abrupt: function abrupt(type, arg) {
+          abrupt: function (type, arg) {
             for (var i = this.tryEntries.length - 1; i >= 0; --i) {
               var entry = this.tryEntries[i];
               if (entry.tryLoc <= this.prev && hasOwn.call(entry, "finallyLoc") && this.prev < entry.finallyLoc) {
@@ -9100,7 +8975,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             }
             return this.complete(record);
           },
-          complete: function complete(record, afterLoc) {
+          complete: function (record, afterLoc) {
             if (record.type === "throw") {
               throw record.arg;
             }
@@ -9115,7 +8990,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             }
             return ContinueSentinel;
           },
-          finish: function finish(finallyLoc) {
+          finish: function (finallyLoc) {
             for (var i = this.tryEntries.length - 1; i >= 0; --i) {
               var entry = this.tryEntries[i];
               if (entry.finallyLoc === finallyLoc) {
@@ -9125,7 +9000,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
               }
             }
           },
-          "catch": function _catch(tryLoc) {
+          "catch": function (tryLoc) {
             for (var i = this.tryEntries.length - 1; i >= 0; --i) {
               var entry = this.tryEntries[i];
               if (entry.tryLoc === tryLoc) {
@@ -9142,7 +9017,7 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
             // argument that corresponds to a known catch block.
             throw new Error("illegal catch attempt");
           },
-          delegateYield: function delegateYield(iterable, resultName, nextLoc) {
+          delegateYield: function (iterable, resultName, nextLoc) {
             this.delegate = {
               iterator: values(iterable),
               resultName: resultName,
@@ -9160,13 +9035,12 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       // Among the various tricks for obtaining a reference to the global
       // object, this seems to be the most reliable technique that does not
       // use indirect eval (which violates Content Security Policy).
-      _typeof(global) === "object" ? global : (typeof window === "undefined" ? "undefined" : _typeof(window)) === "object" ? window : (typeof self === "undefined" ? "undefined" : _typeof(self)) === "object" ? self : this);
+      typeof global === "object" ? global : typeof window === "object" ? window : typeof self === "object" ? self : this);
     }).call(this, typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : typeof window !== "undefined" ? window : {});
   }, {}]
 }, {}, [1]);
-var App = /*#__PURE__*/function () {
-  function App(el, args) {
-    _classCallCheck(this, App);
+class App {
+  constructor(el, args) {
     this.el = $(el);
     this.app = args.app;
     this.data = args.data;
@@ -9182,1285 +9056,828 @@ var App = /*#__PURE__*/function () {
     });
     this.msgs = this.getMsgs();
   }
-  _createClass(App, [{
-    key: "getMsgs",
-    value: function getMsgs() {
-      return window.apps.locale;
+  getMsgs() {
+    return window.apps.locale;
+  }
+  toCamelCase(input) {
+    return input.toLowerCase().replace(/-(.)/g, function (match, group1) {
+      return group1.toUpperCase();
+    });
+  }
+  toId(val) {
+    return val.toLowerCase().replace(/[\W_]+/g, ' ').trim().replaceAll(' ', '-');
+  }
+  toUpperCaseFirst(val) {
+    return val.charAt(0).toUpperCase() + val.slice(1);
+  }
+  handleKeydown(e, trigger) {
+    this.currentTarget(e).trigger(trigger);
+    this.currentTarget(e).focus();
+  }
+  onKeydownEnter(sel, cb, trigger = 'click') {
+    this.el.on('keydown', `${sel}`, (e => {
+      if (this.isEnter(e)) {
+        cb ? cb(e) : this.handleKeydown(e, trigger);
+      }
+    }).bind(this));
+  }
+  currentTarget(e) {
+    return $(e.currentTarget);
+  }
+  isMobile() {
+    return $(window).width() <= 1024;
+  }
+
+  /**
+   * Prevents bubbling of javascript event to parent
+   * @param {*} e Javascript event
+   */
+  stop(e) {
+    e.stopPropagation();
+  }
+
+  /**
+   * Determines whether a keydown/keypress operation is of Enter/13
+   * @param {object} e Event
+   * @returns {boolean}
+   */
+  isEnter(e) {
+    return e.code === this.keycodes.enter;
+  }
+  isEsc(e) {
+    return e.code === this.keycodes.esc;
+  }
+  static isLocal() {
+    return window.location.host.indexOf('localhost') !== -1;
+  }
+  _t(msg) {
+    return this.msgs[msg] || msg;
+  }
+  autoBlobDownloader(data, filename, type = 'text/plain') {
+    const a = document.createElement('a');
+    const url = window.URL.createObjectURL(new Blob(data, {
+      type
+    }));
+    a.href = url;
+    a.download = filename;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    window.URL.revokeObjectURL(url);
+  }
+  static async loadLanguageFile() {
+    try {
+      if (window.apps.locale) return true;
+      let res = await Rest.get(`/lang/${LocalStore.getLanguage()}.json`);
+      window.apps.locale = await res.json();
+      res = await Rest.get('/js/site-search-data.json');
+      if (res.ok) {
+        window.apps.searchData = await res.json();
+        window.apps.searchData.pop();
+      }
+    } catch (e) {
+      console.error(e);
     }
-  }, {
-    key: "toCamelCase",
-    value: function toCamelCase(input) {
-      return input.toLowerCase().replace(/-(.)/g, function (match, group1) {
-        return group1.toUpperCase();
+  }
+  static async loadThemeConfig() {
+    try {
+      if (window.apps.theme) return true;
+      const res = await Rest.get(`/ui-config.json`);
+      window.apps.theme = await res.json();
+    } catch (e) {
+      console.error(e);
+    }
+  }
+  static applyStyles(args) {
+    let css = '';
+    $('img').each(function (i) {
+      let width = $(this).attr('width');
+      if (width && parseInt(width) > 0 && !$(this).hasClass('w-fixed')) {
+        let cls = `imgw--${i}`;
+        $(this).addClass(`${cls}`);
+        width = parseInt(width).toString() === width ? width + 'px' : width;
+        css += `.${cls} {max-width: ${width};}`;
+      }
+    });
+    if (css.length) {
+      $('body').append(`<style>${css}</style>`);
+    }
+    new CodeCopy(document, {
+      app: 'codeCopy',
+      ...args
+    });
+    $('pre').each(function (i) {
+      new Pre(this, {
+        app: '<pre>',
+        ...args
+      });
+    });
+    $('table').each(function (i) {
+      if (!$(this).parent().hasClass('c-table--scrollable')) {
+        $(this).wrap('<div class="c-table c-table--scrollable"></div>');
+      }
+    });
+  }
+  static applyTheme() {
+    const path = window.location.pathname;
+    this.pathBase = path;
+    for (let section in window.apps.theme) {
+      if (path.includes(section)) {
+        const $page = $('.c-documentation');
+        if (window.apps.theme[section].cssModifier) {
+          $page.addClass(`c-documentation--${window.apps.theme[section].cssModifier}`);
+        }
+        if (window.apps.theme[section].classNames) {
+          $page.addClass(window.apps.theme[section].classNames);
+        }
+      }
+    }
+    const format = el => {
+      let html = $(el).html();
+      $(el).html(markdown.default(html));
+    };
+    document.querySelectorAll('body details').forEach(el => {
+      format(el);
+    });
+    document.querySelectorAll('body mdit').forEach(el => {
+      format(el);
+    });
+    document.querySelectorAll('.c-documentation li').forEach(el => {
+      for (const className of ['hm-only', 'sn-only']) {
+        let md = `{.${className}}`;
+        if (el.firstChild.textContent.trim().includes(md)) {
+          $(el.firstChild).parent().addClass(className);
+          el.firstChild.textContent = el.firstChild.textContent.replace(md, '');
+        }
+      }
+    });
+  }
+  static log(title, msg, ops = {}) {
+    const fn = ops.fn || (ops.error ? 'error' : 'log');
+    const color = ops.color || (ops.error ? 'red' : '#bada55');
+    if (App.isLocal()) {
+      console[fn](`%c ${title}`, `background: #222; color: ${color}`);
+      if (msg) {
+        console[fn](msg);
+      }
+    }
+  }
+  log(title, msg, ops = {}) {
+    App.log(title, msg, ops);
+  }
+}
+class Breadcrumbs extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.$ = {
+      list: this.el.find('.js-breadcrumbs__main')
+    };
+    this.build();
+  }
+  build() {
+    let list = '';
+    const path = window.location.pathname;
+    if (this.msgs.breadcrumbRoot) {
+      list += `<li><a href="/">${this.msgs.breadcrumbRoot}</a></li>`;
+    }
+    if (path === '/') {
+      return;
+    }
+    let parts = path.split('/');
+    let href;
+    let name;
+    for (let i = 0; i < parts.length; i++) {
+      name = parts[i];
+      if (name.length) {
+        href = parts.slice(0, i + 1).join('/');
+        list += `<li class="${i === parts.length - 1 ? this.classNames.active : ''}"><a href="${href}">${this.toUpperCaseFirst(name)}</a></li>`;
+      }
+    }
+    this.$.list.html(`<ul>${list}</ul>`);
+  }
+}
+class CodeCopy extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.sections = {};
+    this.sectionsJupyter = {};
+    this.initCopy();
+  }
+  handleCopySource(e) {
+    const $el = this.currentTarget(e);
+    const _sections = $el.attr('data-js-copy').split(',');
+    const text = [];
+    for (let s of _sections) {
+      text.push(this.sections[s]);
+    }
+    this.autoBlobDownloader([text.join('\n')], `${_sections.join('_')}.py`);
+  }
+  handleJupyterGeneration(e) {
+    const $el = this.currentTarget(e);
+    const _sections = $el.attr('data-js-jupyter').split(',');
+    let cells = '';
+    let i = 0;
+    for (let s of _sections) {
+      if (this.sectionsJupyter[s]) {
+        cells += `{
+                   "cell_type": "code",
+                   "execution_count": null,
+                   "id": "b91b4dab7cc822${i}b",
+                   "metadata": {},
+                   "outputs": [],
+                   "source": [${this.sectionsJupyter[s].substring(0, this.sectionsJupyter[s].length - 1)}]
+                  },`;
+        i++;
+      }
+    }
+    let template = `{
+         "cells": [${cells.substring(0, cells.length - 1)}],
+         "metadata": {
+          "kernelspec": {
+           "display_name": "Python 3 (ipykernel)",
+           "language": "python",
+           "name": "python3"
+          },
+          "language_info": {
+           "codemirror_mode": {
+            "name": "ipython",
+            "version": 3
+           },
+           "file_extension": ".py",
+           "mimetype": "text/x-python",
+           "name": "python",
+           "nbconvert_exporter": "python",
+           "pygments_lexer": "ipython3",
+           "version": "3.9.16"
+          }
+         },
+         "nbformat": 4,
+         "nbformat_minor": 5
+        }`;
+    this.autoBlobDownloader([template], `${_sections.join('_')}.ipynb`);
+  }
+  initCopy() {
+    const t = this;
+    $('code').each(function (i) {
+      const s = $(this).attr('data-section');
+      let code = $(this).text().trim();
+      if (s) {
+        let txt = t.sections[s] || '';
+        t.sections[s] = `${txt}\n${code}`;
+        let txt2 = t.sectionsJupyter[s] || '';
+        t.sectionsJupyter[s] = `${txt2}${JSON.stringify(code + '\n')},`;
+      }
+    });
+    $('[data-js-copy]').on('click', e => {
+      this.stop(e);
+      e.preventDefault();
+      this.handleCopySource(e);
+    });
+    $('[data-js-jupyter]').on('click', e => {
+      this.stop(e);
+      e.preventDefault();
+      this.handleJupyterGeneration(e);
+    });
+  }
+}
+class FileMeta extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.$ = {
+      date: this.el.find('.js-fileMeta__date'),
+      label: this.el.find('.js-fileMeta__label')
+    };
+    this.addDate();
+  }
+  toDate(lastMod) {
+    let date = new Date(lastMod);
+    let formattedDate = date.toLocaleDateString('en-US');
+    let formattedTime = date.toLocaleTimeString('en-US');
+    this.$.date.html(formattedDate + ' @ ' + formattedTime);
+  }
+  async addDate() {
+    let lastMod = null;
+    try {
+      let path = window.location.pathname;
+      if (path[path.length - 1] === '/') {
+        path += 'index';
+      }
+      if (!path) return;
+
+      // Find file stat from search indicies
+      let p = path;
+      for (let d of window.apps.searchData) {
+        if (p.toLowerCase() == d.path.toLowerCase() && d.mod.length) {
+          this.toDate(d.mod);
+          this.$.label.addClass(this.classNames.active);
+          return;
+        }
+      }
+
+      // If not found, use the meta from the server
+      let paths = [];
+      if (path.split('.').pop() === path) {
+        paths = [`${path}.html`, `${path}.md`];
+      }
+      for (let p of paths) {
+        if (this.$.date.html() && this.$.date.html().length) return;
+        let r = await Rest.get(p, 'text/plain');
+        if (r.ok) {
+          lastMod = r.headers.get('last-modified');
+          this.toDate(lastMod);
+          this.$.label.addClass(this.classNames.active);
+        } else {
+          this.$.label.removeClass(this.classNames.active);
+          App.log(`Error: ${r.status}`, r.statusText, {
+            error: true
+          });
+        }
+      }
+    } catch (e) {
+      App.log(this.app, e, {
+        error: true
       });
     }
-  }, {
-    key: "toId",
-    value: function toId(val) {
-      return val.toLowerCase().replace(/[\W_]+/g, ' ').trim().replaceAll(' ', '-');
-    }
-  }, {
-    key: "toUpperCaseFirst",
-    value: function toUpperCaseFirst(val) {
-      return val.charAt(0).toUpperCase() + val.slice(1);
-    }
-  }, {
-    key: "handleKeydown",
-    value: function handleKeydown(e, trigger) {
-      this.currentTarget(e).trigger(trigger);
-      this.currentTarget(e).focus();
-    }
-  }, {
-    key: "onKeydownEnter",
-    value: function onKeydownEnter(sel, cb) {
-      var _this = this;
-      var trigger = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 'click';
-      this.el.on('keydown', "".concat(sel), function (e) {
-        if (_this.isEnter(e)) {
-          cb ? cb(e) : _this.handleKeydown(e, trigger);
+  }
+}
+class Footer extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.addYear();
+  }
+  addYear() {
+    this.el.find('.js-footer__date').html(new Date().getFullYear());
+  }
+}
+class GTM extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.event = 'view';
+    this.pageView();
+  }
+  pageView() {
+    this.gtm();
+  }
+  getPath() {
+    const path = window.location.pathname + window.location.search;
+    return path.length > 70 ? window.location.pathname : path;
+  }
+  gtm(args = {}) {
+    let data = {
+      event: this.event,
+      path: this.getPath(),
+      ...args
+    };
+    if (App.isLocal()) console.log(data);
+    dataLayer.push(data);
+  }
+}
+class Header extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.$ = {
+      li: this.el.find('.js-header__menu ul li'),
+      ul: this.el.find('.js-header__menu ul')
+    };
+    this.syncHeader();
+    this.events();
+  }
+  events() {
+    this.$.li.find('a').on('click', (e => {
+      e.preventDefault();
+      const link = this.currentTarget(e).attr('href');
+      if (window.location.pathname !== '/' || link[0] !== '#') {
+        window.location = '/' + link.slice(1);
+      } else {
+        if (link !== '/') {
+          $([document.documentElement, document.body]).animate({
+            scrollTop: $(link).offset().top
+          }, 400);
         }
-      }.bind(this));
+      }
+    }).bind(this));
+  }
+  async syncHeader() {
+    if (!this.msgs.menu && typeof this.msgs.menu !== 'object') return;
+    let x = 1;
+    try {
+      for (let li of this.msgs.menu) {
+        this.log(`Menu ${x}`, li);
+        let $li = this.$.li.eq(x);
+        if ($li.length) {
+          $li.attr('class', li.class);
+          $li.find('a').text(li.name).attr('href', li.href);
+        } else {
+          let $nLi = this.$.li.eq(1).clone();
+          $nLi.attr('class', li.class || null);
+          $nLi.find('a').text(li.name).attr('href', li.href || '#' + this.toId(li.name));
+          this.$.ul.append($nLi);
+        }
+        x++;
+      }
+    } catch (e) {
+      App.log('Error Building Menu: ', e, {
+        error: true
+      });
+      App.log('Language file menu property should be in the format: ', [{
+        name: 'Menu name here',
+        href: '#url'
+      }], {
+        error: true
+      });
     }
-  }, {
-    key: "currentTarget",
-    value: function currentTarget(e) {
-      return $(e.currentTarget);
-    }
-  }, {
-    key: "isMobile",
-    value: function isMobile() {
-      return $(window).width() <= 1024;
-    }
-
-    /**
-     * Prevents bubbling of javascript event to parent
-     * @param {*} e Javascript event
-     */
-  }, {
-    key: "stop",
-    value: function stop(e) {
+  }
+}
+class LocalStore {
+  static langKey = 'language';
+  static setLanguage(lang) {
+    localStorage[LocalStore.langKey] = lang;
+  }
+  static getLanguage() {
+    return localStorage[LocalStore.langKey] || 'en';
+  }
+}
+class Modal extends HTMLElement {
+  showModal() {
+    let title = this.getAttribute('data-title');
+    let body = this.getAttribute('data-body');
+    let sz = this.getAttribute('data-sz') || 'lg';
+    let template = `<!-- Modal -->
+          <div class="modal fade-in appModal" role="dialog" style="display: block; padding-left: 0px;">
+            <div class="modal-dialog modal-${sz}">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <button type="button" class="close" data-dismiss="modal">&times;</button>
+                  ${title ? `<h4 class="modal-title">${title}</h4>` : ''}
+                </div>
+                <div class="modal-body">
+                  <p>${body}</p>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>`;
+    this.removeModal();
+    $('body').prepend(template);
+    this.modalCloseListener();
+  }
+  removeModal() {
+    $('body').find('.appModal').remove();
+  }
+  modalCloseListener() {
+    $('.modal-footer .btn, .modal-header .close').on('click', e => {
+      e.preventDefault();
       e.stopPropagation();
-    }
-
-    /**
-     * Determines whether a keydown/keypress operation is of Enter/13
-     * @param {object} e Event
-     * @returns {boolean}
-     */
-  }, {
-    key: "isEnter",
-    value: function isEnter(e) {
-      return e.code === this.keycodes.enter;
-    }
-  }, {
-    key: "isEsc",
-    value: function isEsc(e) {
-      return e.code === this.keycodes.esc;
-    }
-  }, {
-    key: "_t",
-    value: function _t(msg) {
-      return this.msgs[msg] || msg;
-    }
-  }, {
-    key: "autoBlobDownloader",
-    value: function autoBlobDownloader(data, filename) {
-      var type = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 'text/plain';
-      var a = document.createElement('a');
-      var url = window.URL.createObjectURL(new Blob(data, {
-        type: type
-      }));
-      a.href = url;
-      a.download = filename;
-      document.body.append(a);
-      a.click();
-      a.remove();
-      window.URL.revokeObjectURL(url);
-    }
-  }, {
-    key: "log",
-    value: function log(title, msg) {
-      var ops = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
-      App.log(title, msg, ops);
-    }
-  }], [{
-    key: "isLocal",
-    value: function isLocal() {
-      return window.location.host.indexOf('localhost') !== -1;
-    }
-  }, {
-    key: "loadLanguageFile",
-    value: function () {
-      var _loadLanguageFile = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
-        var res;
-        return _regeneratorRuntime().wrap(function _callee$(_context) {
-          while (1) {
-            switch (_context.prev = _context.next) {
-              case 0:
-                _context.prev = 0;
-                if (!window.apps.locale) {
-                  _context.next = 3;
-                  break;
-                }
-                return _context.abrupt("return", true);
-              case 3:
-                _context.next = 5;
-                return Rest.get("/lang/".concat(LocalStore.getLanguage(), ".json"));
-              case 5:
-                res = _context.sent;
-                _context.next = 8;
-                return res.json();
-              case 8:
-                window.apps.locale = _context.sent;
-                _context.next = 11;
-                return Rest.get('/js/site-search-data.json');
-              case 11:
-                res = _context.sent;
-                if (!res.ok) {
-                  _context.next = 17;
-                  break;
-                }
-                _context.next = 15;
-                return res.json();
-              case 15:
-                window.apps.searchData = _context.sent;
-                window.apps.searchData.pop();
-              case 17:
-                _context.next = 22;
-                break;
-              case 19:
-                _context.prev = 19;
-                _context.t0 = _context["catch"](0);
-                console.error(_context.t0);
-              case 22:
-              case "end":
-                return _context.stop();
-            }
-          }
-        }, _callee, null, [[0, 19]]);
-      }));
-      function loadLanguageFile() {
-        return _loadLanguageFile.apply(this, arguments);
-      }
-      return loadLanguageFile;
-    }()
-  }, {
-    key: "loadThemeConfig",
-    value: function () {
-      var _loadThemeConfig = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee2() {
-        var res;
-        return _regeneratorRuntime().wrap(function _callee2$(_context2) {
-          while (1) {
-            switch (_context2.prev = _context2.next) {
-              case 0:
-                _context2.prev = 0;
-                if (!window.apps.theme) {
-                  _context2.next = 3;
-                  break;
-                }
-                return _context2.abrupt("return", true);
-              case 3:
-                _context2.next = 5;
-                return Rest.get("/ui-config.json");
-              case 5:
-                res = _context2.sent;
-                _context2.next = 8;
-                return res.json();
-              case 8:
-                window.apps.theme = _context2.sent;
-                _context2.next = 14;
-                break;
-              case 11:
-                _context2.prev = 11;
-                _context2.t0 = _context2["catch"](0);
-                console.error(_context2.t0);
-              case 14:
-              case "end":
-                return _context2.stop();
-            }
-          }
-        }, _callee2, null, [[0, 11]]);
-      }));
-      function loadThemeConfig() {
-        return _loadThemeConfig.apply(this, arguments);
-      }
-      return loadThemeConfig;
-    }()
-  }, {
-    key: "applyStyles",
-    value: function applyStyles(args) {
-      var css = '';
-      $('img').each(function (i) {
-        var width = $(this).attr('width');
-        if (width && parseInt(width) > 0 && !$(this).hasClass('w-fixed')) {
-          var cls = "imgw--".concat(i);
-          $(this).addClass("".concat(cls));
-          width = parseInt(width).toString() === width ? width + 'px' : width;
-          css += ".".concat(cls, " {max-width: ").concat(width, ";}");
-        }
-      });
-      if (css.length) {
-        $('body').append("<style>".concat(css, "</style>"));
-      }
-      new CodeCopy(document, _objectSpread({
-        app: 'codeCopy'
-      }, args));
-      $('pre').each(function (i) {
-        new Pre(this, _objectSpread({
-          app: '<pre>'
-        }, args));
-      });
-      $('table').each(function (i) {
-        if (!$(this).parent().hasClass('c-table--scrollable')) {
-          $(this).wrap('<div class="c-table c-table--scrollable"></div>');
-        }
-      });
-    }
-  }, {
-    key: "applyTheme",
-    value: function applyTheme() {
-      var path = window.location.pathname;
-      this.pathBase = path;
-      for (var section in window.apps.theme) {
-        if (path.includes(section)) {
-          var $page = $('.c-documentation');
-          if (window.apps.theme[section].cssModifier) {
-            $page.addClass("c-documentation--".concat(window.apps.theme[section].cssModifier));
-          }
-          if (window.apps.theme[section].classNames) {
-            $page.addClass(window.apps.theme[section].classNames);
-          }
-        }
-      }
-      var format = function format(el) {
-        var html = $(el).html();
-        $(el).html(markdown["default"](html));
-      };
-      document.querySelectorAll('body details').forEach(function (el) {
-        format(el);
-      });
-      document.querySelectorAll('body mdit').forEach(function (el) {
-        format(el);
-      });
-      document.querySelectorAll('.c-documentation li').forEach(function (el) {
-        for (var _i = 0, _arr = ['hm-only', 'sn-only']; _i < _arr.length; _i++) {
-          var className = _arr[_i];
-          var md = "{.".concat(className, "}");
-          if (el.firstChild.textContent.trim().includes(md)) {
-            $(el.firstChild).parent().addClass(className);
-            el.firstChild.textContent = el.firstChild.textContent.replace(md, '');
-          }
-        }
-      });
-    }
-  }, {
-    key: "log",
-    value: function log(title, msg) {
-      var ops = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
-      var fn = ops.fn || (ops.error ? 'error' : 'log');
-      var color = ops.color || (ops.error ? 'red' : '#bada55');
-      if (App.isLocal()) {
-        console[fn]("%c ".concat(title), "background: #222; color: ".concat(color));
-        if (msg) {
-          console[fn](msg);
-        }
-      }
-    }
-  }]);
-  return App;
-}();
-var Breadcrumbs = /*#__PURE__*/function (_App) {
-  _inherits(Breadcrumbs, _App);
-  var _super = _createSuper(Breadcrumbs);
-  function Breadcrumbs(el, args) {
-    var _this2;
-    _classCallCheck(this, Breadcrumbs);
-    _this2 = _super.call(this, el, args);
-    _this2.$ = {
-      list: _this2.el.find('.js-breadcrumbs__main')
-    };
-    _this2.build();
-    return _this2;
-  }
-  _createClass(Breadcrumbs, [{
-    key: "build",
-    value: function build() {
-      var list = '';
-      var path = window.location.pathname;
-      if (this.msgs.breadcrumbRoot) {
-        list += "<li><a href=\"/\">".concat(this.msgs.breadcrumbRoot, "</a></li>");
-      }
-      if (path === '/') {
-        return;
-      }
-      var parts = path.split('/');
-      var href;
-      var name;
-      for (var i = 0; i < parts.length; i++) {
-        name = parts[i];
-        if (name.length) {
-          href = parts.slice(0, i + 1).join('/');
-          list += "<li class=\"".concat(i === parts.length - 1 ? this.classNames.active : '', "\"><a href=\"").concat(href, "\">").concat(this.toUpperCaseFirst(name), "</a></li>");
-        }
-      }
-      this.$.list.html("<ul>".concat(list, "</ul>"));
-    }
-  }]);
-  return Breadcrumbs;
-}(App);
-var CodeCopy = /*#__PURE__*/function (_App2) {
-  _inherits(CodeCopy, _App2);
-  var _super2 = _createSuper(CodeCopy);
-  function CodeCopy(el, args) {
-    var _this3;
-    _classCallCheck(this, CodeCopy);
-    _this3 = _super2.call(this, el, args);
-    _this3.sections = {};
-    _this3.sectionsJupyter = {};
-    _this3.initCopy();
-    return _this3;
-  }
-  _createClass(CodeCopy, [{
-    key: "handleCopySource",
-    value: function handleCopySource(e) {
-      var $el = this.currentTarget(e);
-      var _sections = $el.attr('data-js-copy').split(',');
-      var text = [];
-      var _iterator = _createForOfIteratorHelper(_sections),
-        _step;
-      try {
-        for (_iterator.s(); !(_step = _iterator.n()).done;) {
-          var s = _step.value;
-          text.push(this.sections[s]);
-        }
-      } catch (err) {
-        _iterator.e(err);
-      } finally {
-        _iterator.f();
-      }
-      this.autoBlobDownloader([text.join('\n')], "".concat(_sections.join('_'), ".py"));
-    }
-  }, {
-    key: "handleJupyterGeneration",
-    value: function handleJupyterGeneration(e) {
-      var $el = this.currentTarget(e);
-      var _sections = $el.attr('data-js-jupyter').split(',');
-      var cells = '';
-      var i = 0;
-      var _iterator2 = _createForOfIteratorHelper(_sections),
-        _step2;
-      try {
-        for (_iterator2.s(); !(_step2 = _iterator2.n()).done;) {
-          var s = _step2.value;
-          if (this.sectionsJupyter[s]) {
-            cells += "{\n                   \"cell_type\": \"code\",\n                   \"execution_count\": null,\n                   \"id\": \"b91b4dab7cc822".concat(i, "b\",\n                   \"metadata\": {},\n                   \"outputs\": [],\n                   \"source\": [").concat(this.sectionsJupyter[s].substring(0, this.sectionsJupyter[s].length - 1), "]\n                  },");
-            i++;
-          }
-        }
-      } catch (err) {
-        _iterator2.e(err);
-      } finally {
-        _iterator2.f();
-      }
-      var template = "{\n         \"cells\": [".concat(cells.substring(0, cells.length - 1), "],\n         \"metadata\": {\n          \"kernelspec\": {\n           \"display_name\": \"Python 3 (ipykernel)\",\n           \"language\": \"python\",\n           \"name\": \"python3\"\n          },\n          \"language_info\": {\n           \"codemirror_mode\": {\n            \"name\": \"ipython\",\n            \"version\": 3\n           },\n           \"file_extension\": \".py\",\n           \"mimetype\": \"text/x-python\",\n           \"name\": \"python\",\n           \"nbconvert_exporter\": \"python\",\n           \"pygments_lexer\": \"ipython3\",\n           \"version\": \"3.9.16\"\n          }\n         },\n         \"nbformat\": 4,\n         \"nbformat_minor\": 5\n        }");
-      this.autoBlobDownloader([template], "".concat(_sections.join('_'), ".ipynb"));
-    }
-  }, {
-    key: "initCopy",
-    value: function initCopy() {
-      var _this4 = this;
-      var t = this;
-      $('code').each(function (i) {
-        var s = $(this).attr('data-section');
-        var code = $(this).text().trim();
-        if (s) {
-          var txt = t.sections[s] || '';
-          t.sections[s] = "".concat(txt, "\n").concat(code);
-          var txt2 = t.sectionsJupyter[s] || '';
-          t.sectionsJupyter[s] = "".concat(txt2).concat(JSON.stringify(code + '\n'), ",");
-        }
-      });
-      $('[data-js-copy]').on('click', function (e) {
-        _this4.stop(e);
-        e.preventDefault();
-        _this4.handleCopySource(e);
-      });
-      $('[data-js-jupyter]').on('click', function (e) {
-        _this4.stop(e);
-        e.preventDefault();
-        _this4.handleJupyterGeneration(e);
-      });
-    }
-  }]);
-  return CodeCopy;
-}(App);
-var FileMeta = /*#__PURE__*/function (_App3) {
-  _inherits(FileMeta, _App3);
-  var _super3 = _createSuper(FileMeta);
-  function FileMeta(el, args) {
-    var _this5;
-    _classCallCheck(this, FileMeta);
-    _this5 = _super3.call(this, el, args);
-    _this5.$ = {
-      date: _this5.el.find('.js-fileMeta__date'),
-      label: _this5.el.find('.js-fileMeta__label')
-    };
-    _this5.addDate();
-    return _this5;
-  }
-  _createClass(FileMeta, [{
-    key: "toDate",
-    value: function toDate(lastMod) {
-      var date = new Date(lastMod);
-      var formattedDate = date.toLocaleDateString('en-US');
-      var formattedTime = date.toLocaleTimeString('en-US');
-      this.$.date.html(formattedDate + ' @ ' + formattedTime);
-    }
-  }, {
-    key: "addDate",
-    value: function () {
-      var _addDate = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee3() {
-        var lastMod, path, p, _iterator3, _step3, d, paths, _i2, _paths, _p, r;
-        return _regeneratorRuntime().wrap(function _callee3$(_context3) {
-          while (1) {
-            switch (_context3.prev = _context3.next) {
-              case 0:
-                lastMod = null;
-                _context3.prev = 1;
-                path = window.location.pathname;
-                if (path[path.length - 1] === '/') {
-                  path += 'index';
-                }
-                if (path) {
-                  _context3.next = 6;
-                  break;
-                }
-                return _context3.abrupt("return");
-              case 6:
-                // Find file stat from search indicies
-                p = path;
-                _iterator3 = _createForOfIteratorHelper(window.apps.searchData);
-                _context3.prev = 8;
-                _iterator3.s();
-              case 10:
-                if ((_step3 = _iterator3.n()).done) {
-                  _context3.next = 18;
-                  break;
-                }
-                d = _step3.value;
-                if (!(p.toLowerCase() == d.path.toLowerCase() && d.mod.length)) {
-                  _context3.next = 16;
-                  break;
-                }
-                this.toDate(d.mod);
-                this.$.label.addClass(this.classNames.active);
-                return _context3.abrupt("return");
-              case 16:
-                _context3.next = 10;
-                break;
-              case 18:
-                _context3.next = 23;
-                break;
-              case 20:
-                _context3.prev = 20;
-                _context3.t0 = _context3["catch"](8);
-                _iterator3.e(_context3.t0);
-              case 23:
-                _context3.prev = 23;
-                _iterator3.f();
-                return _context3.finish(23);
-              case 26:
-                // If not found, use the meta from the server
-                paths = [];
-                if (path.split('.').pop() === path) {
-                  paths = ["".concat(path, ".html"), "".concat(path, ".md")];
-                }
-                _i2 = 0, _paths = paths;
-              case 29:
-                if (!(_i2 < _paths.length)) {
-                  _context3.next = 40;
-                  break;
-                }
-                _p = _paths[_i2];
-                if (!(this.$.date.html() && this.$.date.html().length)) {
-                  _context3.next = 33;
-                  break;
-                }
-                return _context3.abrupt("return");
-              case 33:
-                _context3.next = 35;
-                return Rest.get(_p, 'text/plain');
-              case 35:
-                r = _context3.sent;
-                if (r.ok) {
-                  lastMod = r.headers.get('last-modified');
-                  this.toDate(lastMod);
-                  this.$.label.addClass(this.classNames.active);
-                } else {
-                  this.$.label.removeClass(this.classNames.active);
-                  App.log("Error: ".concat(r.status), r.statusText, {
-                    error: true
-                  });
-                }
-              case 37:
-                _i2++;
-                _context3.next = 29;
-                break;
-              case 40:
-                _context3.next = 45;
-                break;
-              case 42:
-                _context3.prev = 42;
-                _context3.t1 = _context3["catch"](1);
-                App.log(this.app, _context3.t1, {
-                  error: true
-                });
-              case 45:
-              case "end":
-                return _context3.stop();
-            }
-          }
-        }, _callee3, this, [[1, 42], [8, 20, 23, 26]]);
-      }));
-      function addDate() {
-        return _addDate.apply(this, arguments);
-      }
-      return addDate;
-    }()
-  }]);
-  return FileMeta;
-}(App);
-var Footer = /*#__PURE__*/function (_App4) {
-  _inherits(Footer, _App4);
-  var _super4 = _createSuper(Footer);
-  function Footer(el, args) {
-    var _this6;
-    _classCallCheck(this, Footer);
-    _this6 = _super4.call(this, el, args);
-    _this6.addYear();
-    return _this6;
-  }
-  _createClass(Footer, [{
-    key: "addYear",
-    value: function addYear() {
-      this.el.find('.js-footer__date').html(new Date().getFullYear());
-    }
-  }]);
-  return Footer;
-}(App);
-var GTM = /*#__PURE__*/function (_App5) {
-  _inherits(GTM, _App5);
-  var _super5 = _createSuper(GTM);
-  function GTM(el, args) {
-    var _this7;
-    _classCallCheck(this, GTM);
-    _this7 = _super5.call(this, el, args);
-    _this7.event = 'view';
-    _this7.pageView();
-    return _this7;
-  }
-  _createClass(GTM, [{
-    key: "pageView",
-    value: function pageView() {
-      this.gtm();
-    }
-  }, {
-    key: "getPath",
-    value: function getPath() {
-      var path = window.location.pathname + window.location.search;
-      return path.length > 70 ? window.location.pathname : path;
-    }
-  }, {
-    key: "gtm",
-    value: function gtm() {
-      var args = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
-      var data = _objectSpread({
-        event: this.event,
-        path: this.getPath()
-      }, args);
-      if (App.isLocal()) console.log(data);
-      dataLayer.push(data);
-    }
-  }]);
-  return GTM;
-}(App);
-var Header = /*#__PURE__*/function (_App6) {
-  _inherits(Header, _App6);
-  var _super6 = _createSuper(Header);
-  function Header(el, args) {
-    var _this8;
-    _classCallCheck(this, Header);
-    _this8 = _super6.call(this, el, args);
-    _this8.$ = {
-      li: _this8.el.find('.js-header__menu ul li'),
-      ul: _this8.el.find('.js-header__menu ul')
-    };
-    _this8.syncHeader();
-    _this8.events();
-    return _this8;
-  }
-  _createClass(Header, [{
-    key: "events",
-    value: function events() {
-      var _this9 = this;
-      this.$.li.find('a').on('click', function (e) {
-        e.preventDefault();
-        var link = _this9.currentTarget(e).attr('href');
-        if (window.location.pathname !== '/' || link[0] !== '#') {
-          window.location = '/' + link.slice(1);
-        } else {
-          if (link !== '/') {
-            $([document.documentElement, document.body]).animate({
-              scrollTop: $(link).offset().top
-            }, 400);
-          }
-        }
-      }.bind(this));
-    }
-  }, {
-    key: "syncHeader",
-    value: function () {
-      var _syncHeader = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee4() {
-        var x, _iterator4, _step4, li, $li, $nLi;
-        return _regeneratorRuntime().wrap(function _callee4$(_context4) {
-          while (1) {
-            switch (_context4.prev = _context4.next) {
-              case 0:
-                if (!(!this.msgs.menu && _typeof(this.msgs.menu) !== 'object')) {
-                  _context4.next = 2;
-                  break;
-                }
-                return _context4.abrupt("return");
-              case 2:
-                x = 1;
-                try {
-                  _iterator4 = _createForOfIteratorHelper(this.msgs.menu);
-                  try {
-                    for (_iterator4.s(); !(_step4 = _iterator4.n()).done;) {
-                      li = _step4.value;
-                      this.log("Menu ".concat(x), li);
-                      $li = this.$.li.eq(x);
-                      if ($li.length) {
-                        $li.attr('class', li["class"]);
-                        $li.find('a').text(li.name).attr('href', li.href);
-                      } else {
-                        $nLi = this.$.li.eq(1).clone();
-                        $nLi.attr('class', li["class"] || null);
-                        $nLi.find('a').text(li.name).attr('href', li.href || '#' + this.toId(li.name));
-                        this.$.ul.append($nLi);
-                      }
-                      x++;
-                    }
-                  } catch (err) {
-                    _iterator4.e(err);
-                  } finally {
-                    _iterator4.f();
-                  }
-                } catch (e) {
-                  App.log('Error Building Menu: ', e, {
-                    error: true
-                  });
-                  App.log('Language file menu property should be in the format: ', [{
-                    name: 'Menu name here',
-                    href: '#url'
-                  }], {
-                    error: true
-                  });
-                }
-              case 4:
-              case "end":
-                return _context4.stop();
-            }
-          }
-        }, _callee4, this);
-      }));
-      function syncHeader() {
-        return _syncHeader.apply(this, arguments);
-      }
-      return syncHeader;
-    }()
-  }]);
-  return Header;
-}(App);
-var LocalStore = /*#__PURE__*/function () {
-  function LocalStore() {
-    _classCallCheck(this, LocalStore);
-  }
-  _createClass(LocalStore, null, [{
-    key: "setLanguage",
-    value: function setLanguage(lang) {
-      localStorage[LocalStore.langKey] = lang;
-    }
-  }, {
-    key: "getLanguage",
-    value: function getLanguage() {
-      return localStorage[LocalStore.langKey] || 'en';
-    }
-  }]);
-  return LocalStore;
-}();
-_defineProperty(LocalStore, "langKey", 'language');
-var Modal = /*#__PURE__*/function (_HTMLElement) {
-  _inherits(Modal, _HTMLElement);
-  var _super7 = _createSuper(Modal);
-  function Modal() {
-    _classCallCheck(this, Modal);
-    return _super7.apply(this, arguments);
-  }
-  _createClass(Modal, [{
-    key: "showModal",
-    value: function showModal() {
-      var title = this.getAttribute('data-title');
-      var body = this.getAttribute('data-body');
-      var sz = this.getAttribute('data-sz') || 'lg';
-      var template = "<!-- Modal -->\n          <div class=\"modal fade-in appModal\" role=\"dialog\" style=\"display: block; padding-left: 0px;\">\n            <div class=\"modal-dialog modal-".concat(sz, "\">\n              <div class=\"modal-content\">\n                <div class=\"modal-header\">\n                  <button type=\"button\" class=\"close\" data-dismiss=\"modal\">&times;</button>\n                  ").concat(title ? "<h4 class=\"modal-title\">".concat(title, "</h4>") : '', "\n                </div>\n                <div class=\"modal-body\">\n                  <p>").concat(body, "</p>\n                </div>\n                <div class=\"modal-footer\">\n                  <button type=\"button\" class=\"btn btn-default\" data-dismiss=\"modal\">Close</button>\n                </div>\n              </div>\n            </div>\n          </div>\n        </div>");
       this.removeModal();
-      $('body').prepend(template);
-      this.modalCloseListener();
-    }
-  }, {
-    key: "removeModal",
-    value: function removeModal() {
-      $('body').find('.appModal').remove();
-    }
-  }, {
-    key: "modalCloseListener",
-    value: function modalCloseListener() {
-      var _this10 = this;
-      $('.modal-footer .btn, .modal-header .close').on('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        _this10.removeModal();
-      });
-    }
-  }, {
-    key: "modalOpenListener",
-    value: function modalOpenListener() {
-      var _this11 = this;
-      $(this).find('.js-modal').on('click', function (e) {
-        _this11.showModal();
-      });
-    }
-  }, {
-    key: "connectedCallback",
-    value: function connectedCallback() {
-      var _this12 = this;
-      setTimeout(function () {
-        _this12.modalOpenListener();
-      }, 1000);
-    }
-  }]);
-  return Modal;
-}( /*#__PURE__*/_wrapNativeSuper(HTMLElement));
+    });
+  }
+  modalOpenListener() {
+    $(this).find('.js-modal').on('click', e => {
+      this.showModal();
+    });
+  }
+  connectedCallback() {
+    setTimeout(() => {
+      this.modalOpenListener();
+    }, 1000);
+  }
+}
 customElements.define('app-modal', Modal);
-var Pre = /*#__PURE__*/function (_App7) {
-  _inherits(Pre, _App7);
-  var _super8 = _createSuper(Pre);
-  function Pre(el, args) {
-    var _this13;
-    _classCallCheck(this, Pre);
-    _this13 = _super8.call(this, el, args);
-    _this13.addToggleBtn();
-    return _this13;
+class Pre extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.addToggleBtn();
   }
-  _createClass(Pre, [{
-    key: "addToggleBtn",
-    value: function addToggleBtn() {
-      this.el.prepend('<div class="pre__toggle" role="button">&nbsp;</div>');
-      this.el.find('.pre__toggle').on('click', function (e) {
-        $(e.currentTarget).parent().toggleClass('is-collapsed');
-      });
-    }
-  }]);
-  return Pre;
-}(App);
-var ProgressBar = /*#__PURE__*/function (_HTMLElement2) {
-  _inherits(ProgressBar, _HTMLElement2);
-  var _super9 = _createSuper(ProgressBar);
-  function ProgressBar() {
-    _classCallCheck(this, ProgressBar);
-    return _super9.apply(this, arguments);
+  addToggleBtn() {
+    this.el.prepend('<div class="pre__toggle" role="button">&nbsp;</div>');
+    this.el.find('.pre__toggle').on('click', e => {
+      $(e.currentTarget).parent().toggleClass('is-collapsed');
+    });
   }
-  _createClass(ProgressBar, [{
-    key: "animate",
-    value: function animate() {
-      $(this).find('.js-progressBar__bar').each(function () {
-        $(this).animate({
-          width: $(this).attr("data-progress") + "%"
-        }, 1000);
-        $(this).text($(this).attr("data-progress") + "%");
-      });
-    }
-  }, {
-    key: "connectedCallback",
-    value: function connectedCallback() {
-      this.animate();
-    }
-  }]);
-  return ProgressBar;
-}( /*#__PURE__*/_wrapNativeSuper(HTMLElement));
+}
+class ProgressBar extends HTMLElement {
+  animate() {
+    $(this).find('.js-progressBar__bar').each(function () {
+      $(this).animate({
+        width: $(this).attr("data-progress") + "%"
+      }, 1000);
+      $(this).text($(this).attr("data-progress") + "%");
+    });
+  }
+  connectedCallback() {
+    this.animate();
+  }
+}
 customElements.define('progress-bar', ProgressBar);
-var Rest = /*#__PURE__*/function () {
-  function Rest() {
-    _classCallCheck(this, Rest);
+class Rest {
+  static async fetchWithTimeout(resource, options = {}) {
+    const {
+      timeout = 5000
+    } = options;
+    const abortController = new AbortController();
+    const id = setTimeout(() => abortController.abort(), timeout);
+    const response = await fetch(resource, {
+      ...options,
+      signal: abortController.signal
+    });
+    clearTimeout(id);
+    return response;
   }
-  _createClass(Rest, null, [{
-    key: "fetchWithTimeout",
-    value: function () {
-      var _fetchWithTimeout = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee5(resource) {
-        var options,
-          _options$timeout,
-          timeout,
-          abortController,
-          id,
-          response,
-          _args5 = arguments;
-        return _regeneratorRuntime().wrap(function _callee5$(_context5) {
-          while (1) {
-            switch (_context5.prev = _context5.next) {
-              case 0:
-                options = _args5.length > 1 && _args5[1] !== undefined ? _args5[1] : {};
-                _options$timeout = options.timeout, timeout = _options$timeout === void 0 ? 5000 : _options$timeout;
-                abortController = new AbortController();
-                id = setTimeout(function () {
-                  return abortController.abort();
-                }, timeout);
-                _context5.next = 6;
-                return fetch(resource, _objectSpread(_objectSpread({}, options), {}, {
-                  signal: abortController.signal
-                }));
-              case 6:
-                response = _context5.sent;
-                clearTimeout(id);
-                return _context5.abrupt("return", response);
-              case 9:
-              case "end":
-                return _context5.stop();
-            }
-          }
-        }, _callee5);
-      }));
-      function fetchWithTimeout(_x) {
-        return _fetchWithTimeout.apply(this, arguments);
+  static async send(url, method, data = {}, type = 'application/json') {
+    try {
+      let options = {
+        timeout: 8000,
+        method: method,
+        headers: {
+          'Content-Type': type
+        }
+      };
+      if (method !== 'GET') {
+        options.extend({
+          body: JSON.stringify(data)
+        });
       }
-      return fetchWithTimeout;
-    }()
-  }, {
-    key: "send",
-    value: function () {
-      var _send = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee6(url, method) {
-        var data,
-          type,
-          options,
-          _args6 = arguments;
-        return _regeneratorRuntime().wrap(function _callee6$(_context6) {
-          while (1) {
-            switch (_context6.prev = _context6.next) {
-              case 0:
-                data = _args6.length > 2 && _args6[2] !== undefined ? _args6[2] : {};
-                type = _args6.length > 3 && _args6[3] !== undefined ? _args6[3] : 'application/json';
-                _context6.prev = 2;
-                options = {
-                  timeout: 8000,
-                  method: method,
-                  headers: {
-                    'Content-Type': type
-                  }
-                };
-                if (method !== 'GET') {
-                  options.extend({
-                    body: JSON.stringify(data)
-                  });
-                }
-                _context6.next = 7;
-                return Rest.fetchWithTimeout(url, options);
-              case 7:
-                return _context6.abrupt("return", _context6.sent);
-              case 10:
-                _context6.prev = 10;
-                _context6.t0 = _context6["catch"](2);
-                console.log(_context6.t0);
-              case 13:
-                return _context6.abrupt("return", null);
-              case 14:
-              case "end":
-                return _context6.stop();
-            }
-          }
-        }, _callee6, null, [[2, 10]]);
-      }));
-      function send(_x2, _x3) {
-        return _send.apply(this, arguments);
-      }
-      return send;
-    }()
-  }, {
-    key: "get",
-    value: function () {
-      var _get = _asyncToGenerator( /*#__PURE__*/_regeneratorRuntime().mark(function _callee7(url, type) {
-        return _regeneratorRuntime().wrap(function _callee7$(_context7) {
-          while (1) {
-            switch (_context7.prev = _context7.next) {
-              case 0:
-                return _context7.abrupt("return", Rest.send(url, 'GET', {}, type));
-              case 1:
-              case "end":
-                return _context7.stop();
-            }
-          }
-        }, _callee7);
-      }));
-      function get(_x4, _x5) {
-        return _get.apply(this, arguments);
-      }
-      return get;
-    }()
-  }, {
-    key: "put",
-    value: function put(url, data, type) {
-      return Rest.send(url, 'PUT', data, type);
+      return await Rest.fetchWithTimeout(url, options);
+    } catch (error) {
+      console.log(error);
     }
-  }, {
-    key: "post",
-    value: function post(url, data, type) {
-      return Rest.send(url, 'POST', data, type);
-    }
-  }, {
-    key: "delete",
-    value: function _delete(url, type) {
-      return Rest.send(url, 'DELETE', {}, type);
-    }
-  }]);
-  return Rest;
-}();
-var Search = /*#__PURE__*/function (_App8) {
-  _inherits(Search, _App8);
-  var _super10 = _createSuper(Search);
-  function Search(el, args) {
-    var _this14;
-    _classCallCheck(this, Search);
-    _this14 = _super10.call(this, el, args);
-    _this14.data = [];
-    _this14.$ = {
-      btn: _this14.el.find('button'),
-      io: _this14.el.find('input'),
-      list: _this14.el.find('.list-group')
+    return null;
+  }
+  static async get(url, type) {
+    return Rest.send(url, 'GET', {}, type);
+  }
+  static put(url, data, type) {
+    return Rest.send(url, 'PUT', data, type);
+  }
+  static post(url, data, type) {
+    return Rest.send(url, 'POST', data, type);
+  }
+  static delete(url, type) {
+    return Rest.send(url, 'DELETE', {}, type);
+  }
+}
+class Search extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.data = [];
+    this.$ = {
+      btn: this.el.find('button'),
+      io: this.el.find('input'),
+      list: this.el.find('.list-group')
     };
-    _this14.getData();
-    _this14.events();
-    return _this14;
+    this.getData();
+    this.events();
   }
-  _createClass(Search, [{
-    key: "getData",
-    value: function getData() {
-      this.data = window.apps.searchData;
-    }
-  }, {
-    key: "searchSite",
-    value: function searchSite(val) {
-      var found = [];
-      var dict = {};
-      var _iterator5 = _createForOfIteratorHelper(this.data),
-        _step5;
-      try {
-        for (_iterator5.s(); !(_step5 = _iterator5.n()).done;) {
-          var _d = _step5.value;
-          if ((_d === null || _d === void 0 ? void 0 : _d.title.toLowerCase().indexOf(val.toLowerCase())) > -1 && !dict[_d.path]) {
-            found.push(_d);
-            dict[_d.path] = true;
-          }
-        }
-      } catch (err) {
-        _iterator5.e(err);
-      } finally {
-        _iterator5.f();
+  getData() {
+    this.data = window.apps.searchData;
+  }
+  searchSite(val) {
+    let found = [];
+    let dict = {};
+    for (let d of this.data) {
+      if (d?.title.toLowerCase().indexOf(val.toLowerCase()) > -1 && !dict[d.path]) {
+        found.push(d);
+        dict[d.path] = true;
       }
-      var html = '';
-      for (var _i3 = 0, _found = found; _i3 < _found.length; _i3++) {
-        var d = _found[_i3];
-        html += "<li><a href=\"".concat(d.path, "\" title=\"").concat(d.title, " ").concat(d.path, "\">").concat(d.title, " <small>").concat(d.path, "</small></a></li>");
-      }
-      this.$.list.addClass('is-active');
-      if (!found.length) {
-        html = '<li><span>No results</span></li>';
-      }
-      this.$.list.html(html);
     }
-  }, {
-    key: "clearResults",
-    value: function clearResults() {
-      this.$.list.removeClass('is-active');
-      this.$.list.html('');
+    let html = '';
+    for (let d of found) {
+      html += `<li><a href="${d.path}" title="${d.title} ${d.path}">${d.title} <small>${d.path}</small></a></li>`;
     }
-  }, {
-    key: "closeSearch",
-    value: function closeSearch() {
-      this.$.io.val('');
+    this.$.list.addClass('is-active');
+    if (!found.length) {
+      html = '<li><span>No results</span></li>';
+    }
+    this.$.list.html(html);
+  }
+  clearResults() {
+    this.$.list.removeClass('is-active');
+    this.$.list.html('');
+  }
+  closeSearch() {
+    this.$.io.val('');
+    this.clearResults();
+    this.$.io.addClass('is-hidden');
+  }
+  events() {
+    this.$.btn.on('click', (e => {
+      e.preventDefault();
       this.clearResults();
-      this.$.io.addClass('is-hidden');
-    }
-  }, {
-    key: "events",
-    value: function events() {
-      var _this15 = this;
-      this.$.btn.on('click', function (e) {
-        e.preventDefault();
-        _this15.clearResults();
-        if (_this15.$.io.val().length && !_this15.$.io.hasClass('is-hidden')) {
-          _this15.searchSite(_this15.$.io.val());
-        } else {
-          _this15.$.io.val('');
-          _this15.$.io.toggleClass('is-hidden');
-          if (!_this15.$.io.hasClass('is-hidden')) {
-            _this15.$.io.focus();
-          }
+      if (this.$.io.val().length && !this.$.io.hasClass('is-hidden')) {
+        this.searchSite(this.$.io.val());
+      } else {
+        this.$.io.val('');
+        this.$.io.toggleClass('is-hidden');
+        if (!this.$.io.hasClass('is-hidden')) {
+          this.$.io.focus();
         }
-      }.bind(this));
-      $(window).on('keydown', function (e) {
-        if (_this15.isEsc(e)) {
-          _this15.closeSearch();
-        }
-      }.bind(this));
-      $('[role="main"]').on('click', function (e) {
-        e.stopPropagation();
-        _this15.closeSearch();
-      }.bind(this));
-    }
-  }]);
-  return Search;
-}(App);
-var Sidebar = /*#__PURE__*/function (_App9) {
-  _inherits(Sidebar, _App9);
-  var _super11 = _createSuper(Sidebar);
-  function Sidebar(el, args) {
-    var _this16;
-    _classCallCheck(this, Sidebar);
-    _this16 = _super11.call(this, el, args);
-    _this16.$ = {
-      wrap: _this16.el.find('.js-sidebar__wrap'),
-      main: _this16.el.find('.js-sidebar__main'),
-      list: _this16.el.find('.js-sidebar__list'),
+      }
+    }).bind(this));
+    $(window).on('keydown', (e => {
+      if (this.isEsc(e)) {
+        this.closeSearch();
+      }
+    }).bind(this));
+    $('[role="main"]').on('click', (e => {
+      e.stopPropagation();
+      this.closeSearch();
+    }).bind(this));
+  }
+}
+class Sidebar extends App {
+  constructor(el, args) {
+    super(el, args);
+    this.$ = {
+      wrap: this.el.find('.js-sidebar__wrap'),
+      main: this.el.find('.js-sidebar__main'),
+      list: this.el.find('.js-sidebar__list'),
       hs: $('.c-documentation').find('h1, h2, h3, h4, h5, h6')
     };
-    _this16.sizeSideBar();
-    _this16.pathBase = '/';
-    _this16.classNames.root = 'is-root';
-    _this16.classNames["static"] = 'is-static';
-    _this16.headerHeight = 90;
-    _this16.events();
-    _this16.determineContentBuilder();
-    _this16.sizeSideBarHeight();
-    _this16.togglePositioning();
-    _this16.addPageId();
-    return _this16;
+    this.sizeSideBar();
+    this.pathBase = '/';
+    this.classNames.root = 'is-root';
+    this.classNames.static = 'is-static';
+    this.headerHeight = 90;
+    this.events();
+    this.determineContentBuilder();
+    this.sizeSideBarHeight();
+    this.togglePositioning();
+    this.addPageId();
   }
-  _createClass(Sidebar, [{
-    key: "addPageId",
-    value: function addPageId() {
-      var id = window.location.pathname.replaceAll('/', '-');
-      id = id.substring(1, id.length - 1);
-      this.el.attr('id', "c-sidebar__".concat(this.toCamelCase(id)));
-    }
-  }, {
-    key: "determineContentBuilder",
-    value: function determineContentBuilder() {
-      var hasBuiltSidebar = false;
-      var path = window.location.pathname;
-      this.pathBase = path;
-      var sidebars = this.msgs.sidebars || {};
-      for (var sidebarKey in sidebars) {
-        var hasSidebar = sidebars[sidebarKey].isCascading ? path.includes(sidebarKey) : path === sidebarKey;
-        if (hasSidebar) {
-          this.pathBase = sidebarKey;
-          if (this.hasChildren(sidebars[sidebarKey])) {
-            var className = sidebars[sidebarKey].className;
-            sidebars[sidebarKey].className = this.classNames.root + " ".concat(className || '');
-            this.renderList(sidebars[sidebarKey]);
-            hasBuiltSidebar = true;
-          }
+  addPageId() {
+    let id = window.location.pathname.replaceAll('/', '-');
+    id = id.substring(1, id.length - 1);
+    this.el.attr('id', `c-sidebar__${this.toCamelCase(id)}`);
+  }
+  determineContentBuilder() {
+    let hasBuiltSidebar = false;
+    const path = window.location.pathname;
+    this.pathBase = path;
+    const sidebars = this.msgs.sidebars || {};
+    for (let sidebarKey in sidebars) {
+      const hasSidebar = sidebars[sidebarKey].isCascading ? path.includes(sidebarKey) : path === sidebarKey;
+      if (hasSidebar) {
+        this.pathBase = sidebarKey;
+        if (this.hasChildren(sidebars[sidebarKey])) {
+          const className = sidebars[sidebarKey].className;
+          sidebars[sidebarKey].className = this.classNames.root + ` ${className || ''}`;
+          this.renderList(sidebars[sidebarKey]);
+          hasBuiltSidebar = true;
         }
       }
-      if (!hasBuiltSidebar) {
-        this.buildTableOfContents();
-      }
     }
-  }, {
-    key: "events",
-    value: function events() {
-      var _this17 = this;
-      $(document).on('scroll', function (e) {
-        var st = $(document).scrollTop();
-        if (st > _this17.headerHeight && !_this17.isMobile()) {
-          _this17.el.addClass(_this17.classNames.active);
-        } else {
-          _this17.el.removeClass(_this17.classNames.active);
-        }
-      }.bind(this));
-      $(window).on('resize', function (e) {
-        _this17.sizeSideBar();
-        _this17.togglePositioning();
-      }.bind(this));
-      $('body').on('click', '.has-collapser', function (e) {
-        e.stopPropagation();
-        $(e.currentTarget).toggleClass('is-open').find('> ul').toggleClass('is-visible');
-      });
+    if (!hasBuiltSidebar) {
+      this.buildTableOfContents();
     }
-  }, {
-    key: "togglePositioning",
-    value: function togglePositioning() {
-      if (window.innerHeight <= 750) {
-        this.el.addClass(this.classNames["static"]);
+  }
+  events() {
+    $(document).on('scroll', (e => {
+      const st = $(document).scrollTop();
+      if (st > this.headerHeight && !this.isMobile()) {
+        this.el.addClass(this.classNames.active);
       } else {
-        this.el.removeClass(this.classNames["static"]);
+        this.el.removeClass(this.classNames.active);
       }
+    }).bind(this));
+    $(window).on('resize', (e => {
+      this.sizeSideBar();
+      this.togglePositioning();
+    }).bind(this));
+    $('body').on('click', '.has-collapser', e => {
+      e.stopPropagation();
+      $(e.currentTarget).toggleClass('is-open').find('> ul').toggleClass('is-visible');
+    });
+  }
+  togglePositioning() {
+    if (window.innerHeight <= 750) {
+      this.el.addClass(this.classNames.static);
+    } else {
+      this.el.removeClass(this.classNames.static);
     }
-  }, {
-    key: "sizeSideBar",
-    value: function sizeSideBar() {
-      this.$.main.css('width', this.$.wrap.width());
-      this.sizeSideBarHeight();
-    }
-  }, {
-    key: "sizeSideBarHeight",
-    value: function sizeSideBarHeight() {
-      var max = 700;
-      var height = $(window).height() - this.headerHeight;
-      height = height > max ? max : height;
-      this.$.list.css('max-height', height);
-    }
-  }, {
-    key: "buildTableOfContents",
-    value: function buildTableOfContents() {
-      var _this18 = this;
-      var rootChildren = [];
-      var root = {
-        tag: 'h0',
-        c: rootChildren,
-        p: {},
-        className: this.classNames.root
-      };
-      var stack = [root];
-      var traverse = function traverse(node, el, idx) {
-        if (!stack.length) return;
-        var top = stack[stack.length - 1];
-        var n1 = Number(node[1]);
-        var n2 = Number(top.tag[1]);
-        var label = $(el).text();
-        if (label) {
-          var id = $(el).attr('id') || _this18.toId(label);
-          var pack = {
-            tag: node,
-            id: id,
-            label: label,
-            c: [],
-            idx: idx
-          };
-          if (n1 > n2) {
-            pack.p = top;
-            top.c.push(pack);
-            stack.push(pack);
-          } else if (n1 === n2) {
-            pack.p = top.p;
-            top.p.c.push(pack);
-            stack.push(pack);
-          } else {
-            while (n1 < n2) {
-              stack.pop();
-              top = stack[stack.length - 1];
-              n2 = Number(top.tag[1]);
-            }
-            traverse(node, el, idx);
+  }
+  sizeSideBar() {
+    this.$.main.css('width', this.$.wrap.width());
+    this.sizeSideBarHeight();
+  }
+  sizeSideBarHeight() {
+    const max = 700;
+    let height = $(window).height() - this.headerHeight;
+    height = height > max ? max : height;
+    this.$.list.css('max-height', height);
+  }
+  buildTableOfContents() {
+    let rootChildren = [];
+    let root = {
+      tag: 'h0',
+      c: rootChildren,
+      p: {},
+      className: this.classNames.root
+    };
+    let stack = [root];
+    const traverse = (node, el, idx) => {
+      if (!stack.length) return;
+      let top = stack[stack.length - 1];
+      let n1 = Number(node[1]);
+      let n2 = Number(top.tag[1]);
+      const label = $(el).text();
+      if (label) {
+        let id = $(el).attr('id') || this.toId(label);
+        let pack = {
+          tag: node,
+          id,
+          label,
+          c: [],
+          idx
+        };
+        if (n1 > n2) {
+          pack.p = top;
+          top.c.push(pack);
+          stack.push(pack);
+        } else if (n1 === n2) {
+          pack.p = top.p;
+          top.p.c.push(pack);
+          stack.push(pack);
+        } else {
+          while (n1 < n2) {
+            stack.pop();
+            top = stack[stack.length - 1];
+            n2 = Number(top.tag[1]);
           }
+          traverse(node, el, idx);
         }
-      };
-      this.$.hs.each(function (i, el) {
-        var node = el.nodeName.toLowerCase();
-        traverse(node, el, i);
-      });
-      App.log('The generated Table of Contents:', root);
-      if (root.c.length) {
-        this.renderList(root);
       }
+    };
+    this.$.hs.each((i, el) => {
+      const node = el.nodeName.toLowerCase();
+      traverse(node, el, i);
+    });
+    App.log('The generated Table of Contents:', root);
+    if (root.c.length) {
+      this.renderList(root);
     }
-  }, {
-    key: "getChildren",
-    value: function getChildren(root) {
-      return root.c || root.items;
-    }
-  }, {
-    key: "renderList",
-    value: function renderList(root) {
-      var html = "<ul>";
-      html = this.getList(root, html);
-      html += "</ul>";
-      this.$.list.html(html);
+  }
+  getChildren(root) {
+    return root.c || root.items;
+  }
+  renderList(root) {
+    let html = `<ul>`;
+    html = this.getList(root, html);
+    html += `</ul>`;
+    this.$.list.html(html);
 
-      // Remove root and replace. Root from recursion has no content.
-      var $main = '<ul>' + this.$.list.find(".".concat(this.classNames.root, " ul")).html() + '</ul>';
-      this.$.list.html($main);
+    // Remove root and replace. Root from recursion has no content.
+    const $main = '<ul>' + this.$.list.find(`.${this.classNames.root} ul`).html() + '</ul>';
+    this.$.list.html($main);
 
-      // Hide if root has no children
-      if (this.getChildren(root).length === 1 && !this.getChildren(this.getChildren(root)[0]).length) {
-        this.$.main.addClass('hide');
-      }
+    // Hide if root has no children
+    if (this.getChildren(root).length === 1 && !this.getChildren(this.getChildren(root)[0]).length) {
+      this.$.main.addClass('hide');
     }
-  }, {
-    key: "hasChildren",
-    value: function hasChildren(n) {
-      var min = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 0;
-      return n.c && n.c.length > min || n.items && n.items.length > min;
+  }
+  hasChildren(n, min = 0) {
+    return n.c && n.c.length > min || n.items && n.items.length > min;
+  }
+  getList(root, html, level = 0) {
+    let n = root;
+    const levelClass = `c-sidebar__level--${level}`;
+    let classes = `${levelClass} `;
+    classes += `${this.hasChildren(n) ? 'has-children' : ''} ${n.className || ''}`;
+    if (level > 1) {
+      classes += `${this.hasChildren(n, 2) ? 'has-collapser' : ''}`;
     }
-  }, {
-    key: "getList",
-    value: function getList(root, html) {
-      var level = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 0;
-      var n = root;
-      var levelClass = "c-sidebar__level--".concat(level);
-      var classes = "".concat(levelClass, " ");
-      classes += "".concat(this.hasChildren(n) ? 'has-children' : '', " ").concat(n.className || '');
-      if (level > 1) {
-        classes += "".concat(this.hasChildren(n, 2) ? 'has-collapser' : '');
+    const name = n.label || n.name;
+    const hrefDefault = n.id ? `#${n.id}` : `${this.pathBase}${name}`;
+    html += `<li class="${classes}" title="${name}"><a href="${n.href ? n.href : hrefDefault}">${name}</a>`;
+    if (this.hasChildren(n)) {
+      html += `<ul class='${levelClass} has-parent'>`;
+      for (let c of this.getChildren(n)) {
+        html = this.getList(c, html, level + 1);
       }
-      var name = n.label || n.name;
-      var hrefDefault = n.id ? "#".concat(n.id) : "".concat(this.pathBase).concat(name);
-      html += "<li class=\"".concat(classes, "\" title=\"").concat(name, "\"><a href=\"").concat(n.href ? n.href : hrefDefault, "\">").concat(name, "</a>");
-      if (this.hasChildren(n)) {
-        html += "<ul class='".concat(levelClass, " has-parent'>");
-        var _iterator6 = _createForOfIteratorHelper(this.getChildren(n)),
-          _step6;
-        try {
-          for (_iterator6.s(); !(_step6 = _iterator6.n()).done;) {
-            var c = _step6.value;
-            html = this.getList(c, html, level + 1);
-          }
-        } catch (err) {
-          _iterator6.e(err);
-        } finally {
-          _iterator6.f();
-        }
-        html += "</ul>";
-      }
-      html += '</li>';
-      return html;
+      html += `</ul>`;
     }
-  }]);
-  return Sidebar;
-}(App);
+    html += '</li>';
+    return html;
+  }
+}
+
 /**
  * JS functionality which enhance site functionality, not necessarily part of the core.
  * @param {string} source
  * @param {object} args
  * @returns
  */
-function ZIndex(source) {
-  var args = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+
+function ZIndex(source, args = null) {
   App.log('Apps started ...');
   if (window.apps[source] !== undefined) {
     return;
   }
   window.apps[source] = args;
   App.applyTheme();
-  var apps = {
+  let apps = {
     sidebar: Sidebar,
     breadcrumbs: Breadcrumbs,
     footer: Footer,
@@ -10472,28 +9889,26 @@ function ZIndex(source) {
   args = args || window.apps.init;
   try {
     App.applyStyles(args);
-    var _loop = function _loop(app) {
-      document.querySelectorAll("[class*='js-app--".concat(app, "'], [data-js-").concat(app, "]")).forEach(function (el) {
-        new apps[app](el, _objectSpread({
-          app: app
-        }, args));
+    for (let app in apps) {
+      document.querySelectorAll(`[class*='js-app--${app}'], [data-js-${app}]`).forEach(el => {
+        new apps[app](el, {
+          app,
+          ...args
+        });
       });
-    };
-    for (var app in apps) {
-      _loop(app);
     }
   } catch (e) {
     console.error(e);
   }
 }
-window.addEventListener('load', function (event) {
+window.addEventListener('load', event => {
   App.log('SenNet Docs ...', null, {
     color: 'pink'
   });
   window.apps = window.apps || {};
-  App.loadLanguageFile().then(function (m) {
-    App.loadThemeConfig().then(function () {
+  App.loadLanguageFile().then((m => {
+    App.loadThemeConfig().then(() => {
       ZIndex('init');
     });
-  }.bind(_this19));
+  }).bind(this));
 });
