@@ -2,7 +2,6 @@ include ../../components/mixins/gtm
 include ../../components/mixins/gtmNoScript
 
 doctype html
-meta(charset='utf-8')
 html
     head
         // This html file was auto generated and should not be edited.
@@ -15,6 +14,7 @@ html
         script(type='module'
             src='./xac-sankey.js')
         title=_t('SenNet Data Sankey', _m)
+        meta(charset='utf-8')
     body
         +gtmNoScript
         div.c-sankey#js-sankey

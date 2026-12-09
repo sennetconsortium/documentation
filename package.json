@@ -35,9 +35,9 @@
     "trailingComma": "none"
   },
   "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
     "gulp-header": "^2.0.12",
     "gulp-stylus": "^3.0.1",
-    "marked": "^18.4.1",
-    "xmldom": "^0.6.0"
+    "marked": "^18.4.1"
   }
 }
