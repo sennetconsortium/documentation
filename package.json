@@ -11,8 +11,10 @@
     "gulp": "^5.0.1",
     "gulp-babel": "^8.1.0",
     "gulp-concat": "^2.6.1",
+    "gulp-header": "^2.0.12",
     "gulp-plumber": "^1.2.1",
     "gulp-pug": "^5.0.0",
+    "gulp-stylus": "^3.0.1",
     "loglevel": "^1.9.2",
     "prettier": "^3.10.2",
     "pug": "^3.0.4",
@@ -36,8 +38,6 @@
   },
   "dependencies": {
     "@xmldom/xmldom": "^0.9.12",
-    "gulp-header": "^2.0.12",
-    "gulp-stylus": "^3.0.1",
     "marked": "^18.4.1"
   }
 }
