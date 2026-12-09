@@ -17,18 +17,6 @@
                                 "tagId": "null",
                                 "path": "/request-hub-access/"
                             },{
-                                "title": "Source Murine",
-                                "mod": "Tue Dec 9 12:09:06 2025 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/registration/schemas/source-murine/"
-                            },{
-                                "title": "Metadata schema",
-                                "mod": "Tue Dec 9 12:09:06 2025 -0500",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/registration/schemas/source-murine/"
-                            },{
                                 "title": "Sample Suspension",
                                 "mod": "Mon Sep 29 16:40:22 2025 -0400",
                                 "tag": "h1",
@@ -40,6 +28,18 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/registration/schemas/sample-suspension/"
+                            },{
+                                "title": "Source Murine",
+                                "mod": "Tue Dec 9 12:09:06 2025 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/registration/schemas/source-murine/"
+                            },{
+                                "title": "Metadata schema",
+                                "mod": "Tue Dec 9 12:09:06 2025 -0500",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/registration/schemas/source-murine/"
                             },{
                                 "title": "Sample Section",
                                 "mod": "Mon Sep 29 16:40:22 2025 -0400",
@@ -179,36 +179,6 @@
                                 "tagId": "null",
                                 "path": "/registration/bulk-registration/"
                             },{
-                                "title": "Project (HuBMAP/SenNet) specific content",
-                                "mod": "Wed Apr 29 15:57:27 2026 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/project-context-example"
-                            },{
-                                "title": "Example:",
-                                "mod": "Wed Apr 29 15:57:27 2026 -0400",
-                                "tag": "h4",
-                                "tagId": "null",
-                                "path": "/project-context-example"
-                            },{
-                                "title": "SenNet Provenance Graph",
-                                "mod": "Mon Apr 21 10:10:34 2025 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/provenance/"
-                            },{
-                                "title": "Overview",
-                                "mod": "Mon Apr 21 10:10:34 2025 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/provenance/"
-                            },{
-                                "title": "Description",
-                                "mod": "Mon Apr 21 10:10:34 2025 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/provenance/"
-                            },{
                                 "title": "SenNet Source schema",
                                 "mod": "Mon Sep 29 16:40:22 2025 -0400",
                                 "tag": "h1",
@@ -244,6 +214,36 @@
                                 "tag": "h3",
                                 "tagId": "null",
                                 "path": "/param-search/schema-source"
+                            },{
+                                "title": "SenNet Provenance Graph",
+                                "mod": "Mon Apr 21 10:10:34 2025 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/provenance/"
+                            },{
+                                "title": "Overview",
+                                "mod": "Mon Apr 21 10:10:34 2025 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/provenance/"
+                            },{
+                                "title": "Description",
+                                "mod": "Mon Apr 21 10:10:34 2025 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/provenance/"
+                            },{
+                                "title": "Project (HuBMAP/SenNet) specific content",
+                                "mod": "Wed Apr 29 15:57:27 2026 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/project-context-example"
+                            },{
+                                "title": "Example:",
+                                "mod": "Wed Apr 29 15:57:27 2026 -0400",
+                                "tag": "h4",
+                                "tagId": "null",
+                                "path": "/project-context-example"
                             },{
                                 "title": "SenNet Sample schema",
                                 "mod": "Mon Sep 29 16:40:22 2025 -0400",
@@ -329,12 +329,6 @@
                                 "tagId": "null",
                                 "path": "/param-search/schema-dataset"
                             },{
-                                "title": "Example Data Query and Download",
-                                "mod": "Mon Sep 8 14:53:55 2025 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/param-search/data-query-download-example"
-                            },{
                                 "title": "Dataset Attributes",
                                 "mod": "Tue Apr 29 08:45:15 2025 -0400",
                                 "tag": "h3",
@@ -358,6 +352,12 @@
                                 "tag": "h3",
                                 "tagId": "null",
                                 "path": "/param-search/schema-dataset"
+                            },{
+                                "title": "Example Data Query and Download",
+                                "mod": "Mon Sep 8 14:53:55 2025 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/param-search/data-query-download-example"
                             },{
                                 "title": "Overview",
                                 "mod": "Mon Sep 8 14:53:55 2025 -0400",
@@ -425,12 +425,6 @@
                                 "tagId": "null",
                                 "path": "/metadata/other/antibodies"
                             },{
-                                "title": "SenNet Metadata",
-                                "mod": "Fri Nov 13 16:06:23 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/"
-                            },{
                                 "title": "Source and Sample Metadata",
                                 "mod": "Fri Nov 13 16:06:23 2026 -0500",
                                 "tag": "h2",
@@ -446,6 +440,12 @@
                                 "title": "Other Metadata",
                                 "mod": "Fri Nov 13 16:06:23 2026 -0500",
                                 "tag": "h2",
+                                "tagId": "null",
+                                "path": "/metadata/"
+                            },{
+                                "title": "SenNet Metadata",
+                                "mod": "Fri Nov 13 16:06:23 2026 -0500",
+                                "tag": "h1",
                                 "tagId": "null",
                                 "path": "/metadata/"
                             },{
@@ -509,17 +509,23 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/starmap"
                             },{
+                                "title": "SNARE-seq2 Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/snareseq2"
+                            },{
                                 "title": "Single-nucleus methyl-3C sequencing Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
                                 "tagId": "null",
                                 "path": "/metadata/assay/snm3C-seq"
                             },{
-                                "title": "SNARE-seq2 Metadata Attributes",
+                                "title": "G4X Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
                                 "tagId": "null",
-                                "path": "/metadata/assay/snareseq2"
+                                "path": "/metadata/assay/singular-genomics-g4x"
                             },{
                                 "title": "Slide-seq Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -532,12 +538,6 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/metadata/assay/slideseq"
-                            },{
-                                "title": "G4X Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/singular-genomics-g4x"
                             },{
                                 "title": "SIMS Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -563,12 +563,6 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/seqfish"
                             },{
-                                "title": "Second Harmonic Generation Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/second-harmonic-generation"
-                            },{
                                 "title": "Seq-Scope Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
@@ -587,17 +581,11 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/rnaseq"
                             },{
-                                "title": "RNAseq (with-probes) Metadata Attributes",
+                                "title": "Second Harmonic Generation Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
                                 "tagId": "null",
-                                "path": "/metadata/assay/rnaseq-with-probes"
-                            },{
-                                "title": "Deprecated Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/metadata/assay/rnaseq-with-probes"
+                                "path": "/metadata/assay/second-harmonic-generation"
                             },{
                                 "title": "Raman Imaging Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -610,6 +598,18 @@
                                 "tag": "h1",
                                 "tagId": "null",
                                 "path": "/metadata/assay/pixel-seqv2"
+                            },{
+                                "title": "RNAseq (with-probes) Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/rnaseq-with-probes"
+                            },{
+                                "title": "Deprecated Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/metadata/assay/rnaseq-with-probes"
                             },{
                                 "title": "PhenoCycler Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -677,17 +677,17 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/maldi"
                             },{
-                                "title": "Light-Sheet Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/lightsheet"
-                            },{
                                 "title": "MACSima Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
                                 "tagId": "null",
                                 "path": "/metadata/assay/macsima"
+                            },{
+                                "title": "Light-Sheet Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/lightsheet"
                             },{
                                 "title": "Deprecated Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -719,18 +719,6 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/imc3d"
                             },{
-                                "title": "IMC-2D Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/imc-2d"
-                            },{
-                                "title": "Deprecated Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/metadata/assay/imc-2d"
-                            },{
                                 "title": "Illumina Spatial Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
@@ -742,6 +730,18 @@
                                 "tag": "h1",
                                 "tagId": "null",
                                 "path": "/metadata/assay/iclap"
+                            },{
+                                "title": "IMC-2D Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/imc-2d"
+                            },{
+                                "title": "Deprecated Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/metadata/assay/imc-2d"
                             },{
                                 "title": "Histology Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -779,17 +779,29 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/facs"
                             },{
-                                "title": "Enhanced SRS Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/enhanced-srs"
-                            },{
                                 "title": "DNA Methylation Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
                                 "tagId": "null",
                                 "path": "/metadata/assay/dna-methylation"
+                            },{
+                                "title": "DESI Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/desi"
+                            },{
+                                "title": "Deprecated Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/metadata/assay/desi"
+                            },{
+                                "title": "Enhanced SRS Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/enhanced-srs"
                             },{
                                 "title": "DBiT-seq Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -809,17 +821,17 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/cycif"
                             },{
-                                "title": "DESI Metadata Attributes",
+                                "title": "CosMx Transcriptomics Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
                                 "tagId": "null",
-                                "path": "/metadata/assay/desi"
+                                "path": "/metadata/assay/cosmx-transcriptomics"
                             },{
                                 "title": "Deprecated Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h2",
                                 "tagId": "null",
-                                "path": "/metadata/assay/desi"
+                                "path": "/metadata/assay/cosmx-transcriptomics"
                             },{
                                 "title": "CosMx Proteomics Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -833,6 +845,12 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/confocal"
                             },{
+                                "title": "COMET Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/comet"
+                            },{
                                 "title": "CODEX Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
@@ -844,24 +862,6 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/metadata/assay/codex"
-                            },{
-                                "title": "COMET Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/comet"
-                            },{
-                                "title": "ATACseq Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/atacseq"
-                            },{
-                                "title": "Deprecated Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/metadata/assay/atacseq"
                             },{
                                 "title": "Auto-fluorescence Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -875,6 +875,18 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/af"
                             },{
+                                "title": "ATACseq Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/atacseq"
+                            },{
+                                "title": "Deprecated Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/metadata/assay/atacseq"
+                            },{
                                 "title": "MUSIC (CEDAR) Metadata Attributes",
                                 "mod": "",
                                 "tag": "h1",
@@ -886,12 +898,6 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/metadata/assay/MUSIC-(CEDAR)"
-                            },{
-                                "title": "4i Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/4i"
                             },{
                                 "title": "Cell DIVE Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
@@ -905,11 +911,23 @@
                                 "tagId": "null",
                                 "path": "/metadata/assay/Cell-DIVE"
                             },{
+                                "title": "4i Metadata Attributes",
+                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/metadata/assay/4i"
+                            },{
                                 "title": "10X-Multiome Metadata Attributes",
                                 "mod": "Fri Nov 13 13:02:32 2026 -0500",
                                 "tag": "h1",
                                 "tagId": "null",
                                 "path": "/metadata/assay/10x-multiome"
+                            },{
+                                "title": "Atlas Consortia Sankey (XAC Sankey)",
+                                "mod": "Thu Apr 24 13:22:39 2025 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/libraries/xac-sankey/"
                             },{
                                 "title": "HuBMAP Metadata",
                                 "mod": "Fri Nov 13 16:06:23 2026 -0500",
@@ -934,12 +952,6 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/metadata/DOIs-test-"
-                            },{
-                                "title": "Atlas Consortia Sankey (XAC Sankey)",
-                                "mod": "Thu Apr 24 13:22:39 2025 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/libraries/xac-sankey/"
                             },{
                                 "title": "Provenance UI",
                                 "mod": "Mon Apr 21 10:10:34 2025 -0400",
@@ -1024,6 +1036,12 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/libraries/provenance-ui/foo/"
+                            },{
+                                "title": "Upload Guidelines",
+                                "mod": "Fri Jun 23 14:47:46 2023 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/libraries/ingest-validation-tools/upload-guidelines/"
                             },{
                                 "title": "Getting Started with Data Submission",
                                 "mod": "Wed Nov 18 13:39:35 2026 -0500",
@@ -1121,11 +1139,17 @@
                                 "tagId": "null",
                                 "path": "/libraries/ingest-validation-tools/upload-guidelines/getting-started/"
                             },{
-                                "title": "Upload Guidelines",
-                                "mod": "Fri Jun 23 14:47:46 2023 -0400",
+                                "title": "Ingest Validation Tools & Upload Guidelines",
+                                "mod": "Mon Sep 29 16:40:22 2025 -0400",
                                 "tag": "h1",
                                 "tagId": "null",
-                                "path": "/libraries/ingest-validation-tools/upload-guidelines/"
+                                "path": "/libraries/ingest-validation-tools/"
+                            },{
+                                "title": "New to the Data Submission Process?",
+                                "mod": "Mon Sep 29 16:40:22 2025 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/libraries/ingest-validation-tools/"
                             },{
                                 "title": "Libraries",
                                 "mod": "Wed Apr 23 14:07:18 2025 -0400",
@@ -1156,30 +1180,6 @@
                                 "tag": "h3",
                                 "tagId": "null",
                                 "path": "/libraries/"
-                            },{
-                                "title": "CosMx Transcriptomics Metadata Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/metadata/assay/cosmx-transcriptomics"
-                            },{
-                                "title": "Deprecated Attributes",
-                                "mod": "Fri Nov 13 13:02:32 2026 -0500",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/metadata/assay/cosmx-transcriptomics"
-                            },{
-                                "title": "Ingest Validation Tools & Upload Guidelines",
-                                "mod": "Mon Sep 29 16:40:22 2025 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/libraries/ingest-validation-tools/"
-                            },{
-                                "title": "New to the Data Submission Process?",
-                                "mod": "Mon Sep 29 16:40:22 2025 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/libraries/ingest-validation-tools/"
                             },{
                                 "title": "SenNet Command-Line Transfer (CLT)",
                                 "mod": "Thu Mar 12 15:40:18 2026 -0400",
@@ -1577,6 +1577,84 @@
                                 "tagId": "null",
                                 "path": "/assays/template"
                             },{
+                                "title": "SenNet seqFISH",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "Overview",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "Description",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "Definitions",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "SenNet seqFISH Data States (Levels)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "SenNet Metadata",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "Associated JSON Files",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "SenNet seqFISH Raw File Structure",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "SenNet QA/QC of raw (state0) data files",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "seqFISH Data Processing by the HIVE",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "Terms defined in this document",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "For Additional Help",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
+                                "title": "Last Updated 6/16/2020",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h3",
+                                "tagId": "null",
+                                "path": "/assays/seqfish"
+                            },{
                                 "title": "SenNet RNAseq",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
                                 "tag": "h1",
@@ -1727,84 +1805,6 @@
                                 "tagId": "null",
                                 "path": "/assays/rnaseq"
                             },{
-                                "title": "SenNet seqFISH",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "Overview",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "Description",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "Definitions",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "SenNet seqFISH Data States (Levels)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "SenNet Metadata",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "Associated JSON Files",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "SenNet seqFISH Raw File Structure",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "SenNet QA/QC of raw (state0) data files",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "seqFISH Data Processing by the HIVE",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "Terms defined in this document",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "For Additional Help",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
-                                "title": "Last Updated 6/16/2020",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h3",
-                                "tagId": "null",
-                                "path": "/assays/seqfish"
-                            },{
                                 "title": "SenNet PAS Stained Microscopy",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
                                 "tag": "h1",
@@ -1931,24 +1931,6 @@
                                 "tagId": "null",
                                 "path": "/assays/nano"
                             },{
-                                "title": "seqFISH",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/seqFISH"
-                            },{
-                                "title": "Version 1 (no longer accepting data)",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/seqFISH"
-                            },{
-                                "title": "Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/seqFISH"
-                            },{
                                 "title": "SenNet Multiplexed Immunofluorescence (MxIF)",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
                                 "tag": "h1",
@@ -2015,6 +1997,24 @@
                                 "tagId": "null",
                                 "path": "/assays/metadata/"
                             },{
+                                "title": "seqFISH",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/seqFISH"
+                            },{
+                                "title": "Version 1 (no longer accepting data)",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/seqFISH"
+                            },{
+                                "title": "Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/seqFISH"
+                            },{
                                 "title": "WGS",
                                 "mod": "Tue Sep 10 11:31:57 2024 -0400",
                                 "tag": "h1",
@@ -2063,18 +2063,6 @@
                                 "tagId": "null",
                                 "path": "/assays/metadata/VisiumNoProbes"
                             },{
-                                "title": "Thick-Section-Multiphoton-MxIF",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/ThickSectionMultiphotonMxIF"
-                            },{
-                                "title": "Version 2 (current)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/ThickSectionMultiphotonMxIF"
-                            },{
                                 "title": "SnareSeq2",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
                                 "tag": "h1",
@@ -2086,6 +2074,18 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/assays/metadata/SnareSeq2"
+                            },{
+                                "title": "Thick-Section-Multiphoton-MxIF",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/ThickSectionMultiphotonMxIF"
+                            },{
+                                "title": "Version 2 (current)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/ThickSectionMultiphotonMxIF"
                             },{
                                 "title": "SnareSeq2",
                                 "mod": "Tue Sep 10 11:31:57 2024 -0400",
@@ -2129,18 +2129,6 @@
                                 "tagId": "null",
                                 "path": "/assays/metadata/SIMS"
                             },{
-                                "title": "RNAseq-(with-probes)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseqWithProbes"
-                            },{
-                                "title": "Version 2 (current)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseqWithProbes"
-                            },{
                                 "title": "MIBI",
                                 "mod": "Tue Sep 10 11:31:57 2024 -0400",
                                 "tag": "h1",
@@ -2158,6 +2146,60 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/assays/metadata/MIBI"
+                            },{
+                                "title": "RNAseq-(with-probes)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseqWithProbes"
+                            },{
+                                "title": "Version 2 (current)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseqWithProbes"
+                            },{
+                                "title": "MERFISH",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/MERFISH"
+                            },{
+                                "title": "Version 2 (current)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/MERFISH"
+                            },{
+                                "title": "Light-Sheet",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/LightSheet"
+                            },{
+                                "title": "Version 3 (latest)",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/LightSheet"
+                            },{
+                                "title": "Version 2",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/LightSheet"
+                            },{
+                                "title": "Version 1",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/LightSheet"
+                            },{
+                                "title": "Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/LightSheet"
                             },{
                                 "title": "MALDI",
                                 "mod": "Tue Sep 10 11:31:57 2024 -0400",
@@ -2189,6 +2231,60 @@
                                 "tagId": "null",
                                 "path": "/assays/metadata/MALDI"
                             },{
+                                "title": "RNAseq",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "RNAseq Version 5 (current)",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "RNAseq Version 2",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "bulk-RNA Version 1",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "bulk-RNA Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "scRNAseq Version 3",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "scRNAseq Version 2",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "scRNAseq Version 1",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
+                                "title": "scRNAseq Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/RNAseq"
+                            },{
                                 "title": "MUSIC",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
                                 "tag": "h1",
@@ -2200,6 +2296,156 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/assays/metadata/MUSIC"
+                            },{
+                                "title": "HiFi-Slide",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/HiFi-Slide"
+                            },{
+                                "title": "Version 2 (current)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/HiFi-Slide"
+                            },{
+                                "title": "IMC-2D",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/IMC"
+                            },{
+                                "title": "2D IMC Version 2 (Latest)",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/IMC"
+                            },{
+                                "title": "2D IMC Version 1",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/IMC"
+                            },{
+                                "title": "2D IMC Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/IMC"
+                            },{
+                                "title": "3D IMC Version 1 (no longer accepting data)",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/IMC"
+                            },{
+                                "title": "3D IMC Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/IMC"
+                            },{
+                                "title": "Enhanced-SRS",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/EnhancedSRS"
+                            },{
+                                "title": "Version 2 (current)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/EnhancedSRS"
+                            },{
+                                "title": "GeoMx",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/GeoMx"
+                            },{
+                                "title": "NGS Version 2 (current)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/GeoMx"
+                            },{
+                                "title": "nCounter Version 2 (current)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/GeoMx"
+                            },{
+                                "title": "DESI",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/DESI"
+                            },{
+                                "title": "Version 2 (Latest)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/DESI"
+                            },{
+                                "title": "Histology",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/Histology"
+                            },{
+                                "title": "Version 2 (Latest)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/Histology"
+                            },{
+                                "title": "CODEX",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/CODEX"
+                            },{
+                                "title": "Version 2",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/CODEX"
+                            },{
+                                "title": "Version 1",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/CODEX"
+                            },{
+                                "title": "Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/CODEX"
+                            },{
+                                "title": "Auto-fluorescence",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/metadata/AutoFluorescence"
+                            },{
+                                "title": "Version 2 (Latest)",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/AutoFluorescence"
+                            },{
+                                "title": "Version 1",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/AutoFluorescence"
+                            },{
+                                "title": "Version 0",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/metadata/AutoFluorescence"
                             },{
                                 "title": "LC-MS",
                                 "mod": "Tue Sep 10 11:31:57 2024 -0400",
@@ -2236,150 +2482,6 @@
                                 "tag": "h2",
                                 "tagId": "null",
                                 "path": "/assays/metadata/LC-MS"
-                            },{
-                                "title": "Light-Sheet",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/LightSheet"
-                            },{
-                                "title": "Version 3 (latest)",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/LightSheet"
-                            },{
-                                "title": "Version 2",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/LightSheet"
-                            },{
-                                "title": "Version 1",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/LightSheet"
-                            },{
-                                "title": "Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/LightSheet"
-                            },{
-                                "title": "Histology",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/Histology"
-                            },{
-                                "title": "Version 2 (Latest)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/Histology"
-                            },{
-                                "title": "MERFISH",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/MERFISH"
-                            },{
-                                "title": "Version 2 (current)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/MERFISH"
-                            },{
-                                "title": "HiFi-Slide",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/HiFi-Slide"
-                            },{
-                                "title": "Version 2 (current)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/HiFi-Slide"
-                            },{
-                                "title": "DESI",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/DESI"
-                            },{
-                                "title": "Version 2 (Latest)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/DESI"
-                            },{
-                                "title": "Enhanced-SRS",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/EnhancedSRS"
-                            },{
-                                "title": "Version 2 (current)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/EnhancedSRS"
-                            },{
-                                "title": "Version 2",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/CODEX"
-                            },{
-                                "title": "Version 1",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/CODEX"
-                            },{
-                                "title": "Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/CODEX"
-                            },{
-                                "title": "CODEX",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/CODEX"
-                            },{
-                                "title": "Auto-fluorescence",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/AutoFluorescence"
-                            },{
-                                "title": "Version 2 (Latest)",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/AutoFluorescence"
-                            },{
-                                "title": "Version 1",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/AutoFluorescence"
-                            },{
-                                "title": "Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/AutoFluorescence"
-                            },{
-                                "title": "ATACseq",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/ATACseq"
                             },{
                                 "title": "10X-Multiome",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
@@ -2525,6 +2627,72 @@
                                 "tagId": "null",
                                 "path": "/assays/lightsheet"
                             },{
+                                "title": "SenNet  Liquid Chromatography Mass Spectrometry (LCMS)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h1",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "Overview",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "Description",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "SenNet Data States (Levels)",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "SenNet Metadata",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "Associated Files",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "SenNet QA/QC of raw (state0) data files",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "QC for Lipidomics & Metabolomics",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "Terms defined in this document",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "For Additional Help",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h2",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
+                                "title": "Last Updated 6/22/2020",
+                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "tag": "h3",
+                                "tagId": "null",
+                                "path": "/assays/lcms"
+                            },{
                                 "title": "SenNet Assays",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
                                 "tag": "h1",
@@ -2669,71 +2837,11 @@
                                 "tagId": "null",
                                 "path": "/assays/imc"
                             },{
-                                "title": "SenNet  Liquid Chromatography Mass Spectrometry (LCMS)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
+                                "title": "ATACseq",
+                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
                                 "tag": "h1",
                                 "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "Overview",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "Description",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "SenNet Data States (Levels)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "SenNet Metadata",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "Associated Files",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "SenNet QA/QC of raw (state0) data files",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "QC for Lipidomics & Metabolomics",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "Terms defined in this document",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "For Additional Help",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
-                            },{
-                                "title": "Last Updated 6/22/2020",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h3",
-                                "tagId": "null",
-                                "path": "/assays/lcms"
+                                "path": "/assays/metadata/ATACseq"
                             },{
                                 "title": "Consumer-focused section",
                                 "mod": "Mon Sep 9 15:19:49 2024 -0400",
@@ -3250,112 +3358,4 @@
                                 "tag": "h1",
                                 "tagId": "null",
                                 "path": "/404"
-                            },{
-                                "title": "GeoMx",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/GeoMx"
-                            },{
-                                "title": "NGS Version 2 (current)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/GeoMx"
-                            },{
-                                "title": "nCounter Version 2 (current)",
-                                "mod": "Mon Sep 9 15:19:49 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/GeoMx"
-                            },{
-                                "title": "IMC-2D",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/IMC"
-                            },{
-                                "title": "2D IMC Version 2 (Latest)",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/IMC"
-                            },{
-                                "title": "2D IMC Version 1",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/IMC"
-                            },{
-                                "title": "2D IMC Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/IMC"
-                            },{
-                                "title": "3D IMC Version 1 (no longer accepting data)",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/IMC"
-                            },{
-                                "title": "3D IMC Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/IMC"
-                            },{
-                                "title": "RNAseq",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h1",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "RNAseq Version 5 (current)",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "RNAseq Version 2",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "bulk-RNA Version 1",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "bulk-RNA Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "scRNAseq Version 3",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "scRNAseq Version 2",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "scRNAseq Version 1",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
-                            },{
-                                "title": "scRNAseq Version 0",
-                                "mod": "Tue Sep 10 11:31:57 2024 -0400",
-                                "tag": "h2",
-                                "tagId": "null",
-                                "path": "/assays/metadata/RNAseq"
                             },{}]
