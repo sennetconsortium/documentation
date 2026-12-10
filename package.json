@@ -16,7 +16,6 @@
     "gulp-header": "^2.0.12",
     "gulp-plumber": "^1.2.1",
     "gulp-pug": "^5.0.0",
-    "gulp-stylus": "^3.0.1",
     "loglevel": "^1.9.2",
     "minimatch": ">=11.0.8",
     "picomatch": ">=2.3.2",
