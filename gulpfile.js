@@ -4,9 +4,10 @@ const concat = require('gulp-concat')
 const plumber = require('gulp-plumber')
 const pug = require('gulp-pug')
 const lang = require('./docs/lang/en.json')
-const stylus = require('gulp-stylus')
+const stylus = require('stylus')
 const header = require('gulp-header')
 const { exec } = require('child_process')
+const { Transform } = require('stream')
 
 const pkg = require('./package.json')
 const banner = [
@@ -78,11 +79,29 @@ function html2() {
 
 gulp.task('html-pages', html2)
 
+
+function compileStylus(options = {}) {
+  return new Transform({
+    objectMode: true,
+    transform(file, enc, callback) {
+      if (file.isNull()) return callback(null, file);
+      
+      stylus(file.contents.toString(), { filename: file.path, ...options })
+        .render((err, css) => {
+          if (err) return callback(err);
+          file.contents = Buffer.from(css);
+          file.extname = '.css';
+          callback(null, file);
+        });
+    }
+  });
+}
+
 function css() {
     return gulp
         .src('./src/styles/main.styl')
         .pipe(
-            stylus({
+            compileStylus({
                 compress: true
             })
         )
