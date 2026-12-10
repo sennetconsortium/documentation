@@ -30,4 +30,4 @@ fi
 # Pull in latest changes from the submodule
 git submodule update --init --remote
 
-docker run -it -p4000:4000 -v $S_DOC_DIR:/software-docs hubmap/github-pages-server
+docker run -it -p4000:4000 --name sennet_docs -v $S_DOC_DIR:/software-docs hubmap/github-pages-server
