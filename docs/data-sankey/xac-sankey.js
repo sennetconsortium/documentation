@@ -1,3 +1,5 @@
+import SenNetAdapter from 'https://rawcdn.githack.com/x-atlas-consortia/data-sankey/1.2.0/src/lib/js/adapters/SenNetAdapter.js'
+
 const initSankey = async () => {
     const sankeyOptions = btoa(
         JSON.stringify({
