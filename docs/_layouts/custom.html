@@ -1,0 +1,2 @@
+{% assign navigationHeader = page.navigationHeader | default: "headers/standard.html" %}
+{% include page.html page_header=navigationHeader page_sidebar="empty.html" htmlClassName=page.htmlClassName headEnd=page.headerTags containerClassName=page.containerClassName bodyClassName=page.bodyClassName bodyEnd=page.bodyScripts %}

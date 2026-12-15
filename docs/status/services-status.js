@@ -293,7 +293,7 @@ class ServicesStatus extends HTMLElement {
             },
             {
                 name: 'Endpoint',
-                width: '27%'
+                width: '20%'
             },
             {
                 name: 'Github Repository',
@@ -307,11 +307,11 @@ class ServicesStatus extends HTMLElement {
             },
             {
                 name: 'Usage',
-                width: '17%'
+                width: '20%'
             },
             {
                 name: 'Note',
-                width: '15%'
+                width: '19%'
             }
         ]
         let heading = '<div class="c-table c-table--scrollable"><table><tr>'

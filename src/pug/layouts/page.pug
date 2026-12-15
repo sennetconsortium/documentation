@@ -1,7 +1,7 @@
 include ../components/mixins/head
 include ../components/mixins/gtmNoScript
 doctype html
-html(lang="{{ site.lang | default: 'en-US' }}")
+html(lang="{{ site.lang | default: 'en-US' }}" class="{{ include.htmlClassName }}")
     +head(true)
     body(data-js-gtm class="{{ include.bodyClassName }}")
         +gtmNoScript
