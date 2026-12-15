@@ -2,7 +2,7 @@
 layout: custom
 title: SenNet Data Sankey
 htmlClassName: layout--wide
-containerClassName: ' c-container--noSideBar'
+containerClassName: ' c-container--full'
 navigationHeader: 'empty.html'
 headerTags: |
   <link rel="stylesheet" href="./xac-sankey.css">
@@ -13,7 +13,7 @@ headerTags: |
       }
     }
   </script>
-  <script type="module" src="https://rawcdn.githack.com/x-atlas-consortia/data-sankey/1.2.0/src/lib/js/ConsortiaSankey.js"></script>
+  <script type="module" src="https://rawcdn.githack.com/x-atlas-consortia/data-sankey/1.2.1/src/lib/js/ConsortiaSankey.js"></script>
   <script type="module" src="./xac-sankey.js"></script>
 ---
 
