@@ -10,7 +10,7 @@ var i = 0, j = 0, k = 0,
 var w = window.innerWidth || document.documentElement.clientWidth || document.body.clientWidth;
 var h = window.innerHeight  || document.documentElement.clientHeight  || document.body.clientHeight;
 
-var svg = d3.select("body").append("svg")
+var svg = d3.select("#js-biomarkers").append("svg")
     .attr("width", w)
     .attr("height", h);
 
